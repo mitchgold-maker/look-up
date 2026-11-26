@@ -1,5 +1,768 @@
 [
   {
+    "date": "2026-11-26",
+    "checkedLabel": "Thu Nov 26, 6:00 AM ET",
+    "place": "State College, PA",
+    "placeId": "state-college-pa",
+    "lat": 40.79,
+    "lon": -77.86,
+    "summary": "A wet, windy Thanksgiving night: rain showers and solid cloud from sunset to dawn, with 1 to 2 inches of rain possible today and more tonight.",
+    "featured": "fog",
+    "pick": "Tonight is rained out, so set an alarm for the pre-dawn hours of Monday, November 30: Jupiter, Mars, the star Regulus and a 60% lit Moon gather within about 5 degrees high in the south, with the group most compact around 5:30 AM in the eastern US.",
+    "next": {
+      "name": "Bright space station pass",
+      "date": "2026-11-28"
+    },
+    "sky": {
+      "moon": {
+        "phase": "Waning gibbous",
+        "lit": 94,
+        "note": "Rises roughly three hours after sunset in the east-northeast and is up the rest of the night; hidden by rain cloud tonight."
+      },
+      "items": [
+        {
+          "name": "Saturn",
+          "when": "Evening",
+          "where": "Southeast after sunset",
+          "note": "The only bright evening planet; it ends its backward (retrograde) drift on December 10."
+        },
+        {
+          "name": "Mars and Regulus",
+          "when": "Before dawn",
+          "where": "High in the south, in Leo",
+          "note": "Mars passes 1.7 degrees above Regulus this morning, the first of three meetings through May 2027."
+        },
+        {
+          "name": "Jupiter",
+          "when": "Late night to dawn",
+          "where": "High in the south, 3.6 degrees from Regulus",
+          "note": "Magnitude -2.2, the brightest point in the pre-dawn sky after Venus."
+        },
+        {
+          "name": "Venus",
+          "when": "Before dawn",
+          "where": "Low in the southeast, beside Spica",
+          "note": "A 25% lit crescent in a small telescope."
+        },
+        {
+          "name": "Space station",
+          "when": "6:05 PM",
+          "where": "Northwest to north-northeast, 27 degrees at best",
+          "note": "Bright at magnitude -2.7 but behind rain cloud; Saturday's 62-degree pass is the one to catch."
+        }
+      ]
+    },
+    "quiz": {
+      "q": "Mars meets the star Regulus this morning. How many times will Mars pass Regulus during its 2026-27 appearance?",
+      "options": [
+        "Three times",
+        "Once",
+        "Twice",
+        "Five times"
+      ],
+      "answer": 0,
+      "explain": "Mars passes Regulus moving east on November 26, again while drifting backward around its February 2027 opposition on February 20, and a third time on May 14 once it resumes its eastward motion."
+    },
+    "events": [
+      {
+        "type": "fog",
+        "chance": 8,
+        "title": "Valley fog very unlikely at sunrise",
+        "sub": "The air is saturated all night, but by steady rain, not by clear-sky cooling, and a 6-9 mph breeze keeps it mixed. Expect low cloud on the ridges and rain at dawn rather than a fog sea in the valleys at the 7:12 AM sunrise.",
+        "look": {
+          "bearing": 90,
+          "label": "Down into the valleys from a ridge at sunrise"
+        },
+        "params": {
+          "spreadF": 0,
+          "wind": 6,
+          "cloud": 97
+        },
+        "conds": [
+          {
+            "name": "Air near saturation",
+            "val": "0°F gap (42/42°F at 2 AM)",
+            "score": 0.95,
+            "note": "The NWS has the temperature and dew point equal from 7 PM to 5 AM, because rain is wetting the air."
+          },
+          {
+            "name": "Light wind",
+            "val": "6 mph at 2 AM",
+            "score": 0.7,
+            "note": "Lighter than the evening's 15-21 mph, but still enough to stir the lowest air."
+          },
+          {
+            "name": "Clear sky",
+            "val": "97% cloud, 7 PM to 4 AM",
+            "score": 0.127,
+            "note": "A thick rain deck keeps the ground from cooling, the main way valley fog forms here."
+          }
+        ],
+        "series": [
+          {
+            "label": "Wind speed overnight",
+            "unit": "mph",
+            "max": 25,
+            "source": "National Weather Service",
+            "points": [
+              {
+                "t": "5 PM",
+                "v": 21
+              },
+              {
+                "t": "8 PM",
+                "v": 16
+              },
+              {
+                "t": "11 PM",
+                "v": 9
+              },
+              {
+                "t": "2 AM",
+                "v": 6
+              },
+              {
+                "t": "5 AM",
+                "v": 6
+              },
+              {
+                "t": "8 AM",
+                "v": 9
+              }
+            ]
+          },
+          {
+            "label": "Low cloud overnight",
+            "unit": "%",
+            "max": 100,
+            "source": "Open-Meteo",
+            "points": [
+              {
+                "t": "8 PM",
+                "v": 100
+              },
+              {
+                "t": "11 PM",
+                "v": 86
+              },
+              {
+                "t": "2 AM",
+                "v": 100
+              },
+              {
+                "t": "5 AM",
+                "v": 91
+              },
+              {
+                "t": "8 AM",
+                "v": 99
+              }
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "name": "Smallest temp minus dew point, midnight to 8 AM",
+            "value": "0°F (42/42°F at 2 AM; 0-1°F every hour)",
+            "source": "National Weather Service",
+            "url": "https://api.weather.gov/gridpoints/CTP/69,57/forecast/hourly"
+          },
+          {
+            "name": "Wind at that time",
+            "value": "6 mph",
+            "source": "National Weather Service",
+            "url": "https://api.weather.gov/gridpoints/CTP/69,57/forecast/hourly"
+          },
+          {
+            "name": "Rain chance before dawn",
+            "value": "76-92% from 3 to 6 AM",
+            "source": "National Weather Service",
+            "url": "https://api.weather.gov/gridpoints/CTP/69,57/forecast/hourly"
+          },
+          {
+            "name": "Sunrise",
+            "value": "7:12 AM Fri",
+            "source": "Open-Meteo",
+            "url": "https://api.open-meteo.com/v1/forecast?latitude=40.79&longitude=-77.86&daily=sunrise,sunset&hourly=cloud_cover_low,cloud_cover_mid,cloud_cover_high&timezone=America%2FNew_York&forecast_days=2"
+          },
+          {
+            "name": "Cloud cover, dark hours",
+            "value": "97% (class 9 of 9) at 7 PM, 10 PM, 1 AM and 4 AM",
+            "source": "7Timer",
+            "url": "https://www.7timer.info/bin/astro.php?lon=-77.86&lat=40.79&ac=0&unit=metric&output=json&tzshift=0"
+          }
+        ],
+        "facts": [
+          {
+            "cat": "Tonight",
+            "text": "Open-Meteo keeps low cloud at 86-100% all night while the mid and high layers clear out after 11 PM. That means the cloud is sitting on the ground and the ridgetops, so drivers on the higher roads around State College may meet fog tonight even though the valleys will not fill in the classic way."
+          },
+          {
+            "cat": "New research",
+            "text": "At EGU 2026, a Karlsruhe Institute of Technology team (Keim-Vera, Vüllers, Pauli, Andersen and Cermak) reported 35 fog events measured by their mobile KLOCX station in Austria's Inn Valley in winter 2024-25: 30 were radiation fog, 3 formed as cloud base lowered to the ground, and 2 were precipitation fog, the rain-made kind tonight resembles. Each type formed, matured and cleared on a different timescale."
+          },
+          {
+            "cat": "How it works",
+            "text": "Precipitation fog forms when rain falling from warmer air above evaporates into cooler, near-saturated air below until that air holds no more water and condenses into droplets. Unlike radiation fog it does not need a clear sky, so it can appear in the middle of a rainy night, often lifting into low stratus rather than pooling in valleys."
+          },
+          {
+            "cat": "On this day",
+            "text": "On November 26, 2011, an Atlas V rocket launched NASA's Curiosity rover toward Mars. It landed in Gale Crater in August 2012, and the planet it explores is the one passing the star Regulus in this morning's sky."
+          }
+        ],
+        "research": [
+          {
+            "title": "Life-cycle analysis of fog types in the Inn Valley, Austria",
+            "url": "https://meetingorganizer.copernicus.org/EGU26/EGU26-12985.html",
+            "source": "EGU General Assembly 2026",
+            "note": "Measured how radiation, cloud-lowering and precipitation fog differ in a mountain valley."
+          },
+          {
+            "title": "On This Day, Nov. 26: NASA launches Curiosity rover to look for life on Mars",
+            "url": "https://www.upi.com/Top_News/2024/11/26/On-This-Day-NASA-launches-Curiosity-rover-to-look-for-life-on-Mars/5381732413724/",
+            "source": "UPI",
+            "note": "Curiosity's launch date."
+          }
+        ]
+      },
+      {
+        "type": "sunset",
+        "chance": 8,
+        "title": "Gray sunset at 4:46 PM in steady rain",
+        "sub": "The Sun sets at 4:46 PM in the west-southwest behind cloud that fills every level of the sky, with rain showers and gusty northeast wind. There is no gap for low sunlight to light anything from below.",
+        "look": {
+          "bearing": 242,
+          "label": "West-southwest at 4:46 PM"
+        },
+        "params": {
+          "highCloud": 100
+        },
+        "conds": [
+          {
+            "name": "Cloud to light up",
+            "val": "97% total; 92% low, 100% mid and high at 5 PM",
+            "score": 0.3,
+            "note": "Low cloud this thick blocks the horizon, so even the high cloud above it stays in shadow."
+          },
+          {
+            "name": "Dry at sunset",
+            "val": "94% rain chance at 5 PM",
+            "score": 0.4,
+            "note": "Rain showers with wind near 21 mph at sunset."
+          },
+          {
+            "name": "Forecast confidence",
+            "val": "Rough guide",
+            "score": 0.7,
+            "note": "This rating uses total cloud only and is a rough guide."
+          }
+        ],
+        "series": [
+          {
+            "label": "Low cloud around sunset",
+            "unit": "%",
+            "max": 100,
+            "source": "Open-Meteo",
+            "points": [
+              {
+                "t": "3 PM",
+                "v": 100
+              },
+              {
+                "t": "4 PM",
+                "v": 100
+              },
+              {
+                "t": "5 PM",
+                "v": 92
+              },
+              {
+                "t": "6 PM",
+                "v": 100
+              },
+              {
+                "t": "7 PM",
+                "v": 100
+              }
+            ]
+          },
+          {
+            "label": "High cloud around sunset",
+            "unit": "%",
+            "max": 100,
+            "source": "Open-Meteo",
+            "points": [
+              {
+                "t": "3 PM",
+                "v": 100
+              },
+              {
+                "t": "4 PM",
+                "v": 100
+              },
+              {
+                "t": "5 PM",
+                "v": 100
+              },
+              {
+                "t": "6 PM",
+                "v": 100
+              },
+              {
+                "t": "7 PM",
+                "v": 100
+              }
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "name": "Sunset",
+            "value": "4:46 PM",
+            "source": "Open-Meteo",
+            "url": "https://api.open-meteo.com/v1/forecast?latitude=40.79&longitude=-77.86&daily=sunrise,sunset&hourly=cloud_cover_low,cloud_cover_mid,cloud_cover_high&timezone=America%2FNew_York&forecast_days=2"
+          },
+          {
+            "name": "Cloud at 5 PM",
+            "value": "Low 92%, mid 100%, high 100%",
+            "source": "Open-Meteo",
+            "url": "https://api.open-meteo.com/v1/forecast?latitude=40.79&longitude=-77.86&daily=sunrise,sunset&hourly=cloud_cover_low,cloud_cover_mid,cloud_cover_high&timezone=America%2FNew_York&forecast_days=2"
+          },
+          {
+            "name": "Total cloud at 4 PM",
+            "value": "97% (class 9), rain",
+            "source": "7Timer",
+            "url": "https://www.7timer.info/bin/astro.php?lon=-77.86&lat=40.79&ac=0&unit=metric&output=json&tzshift=0"
+          },
+          {
+            "name": "Rain chance and wind at 5 PM",
+            "value": "94%, 21 mph",
+            "source": "National Weather Service",
+            "url": "https://api.weather.gov/gridpoints/CTP/69,57/forecast/hourly"
+          },
+          {
+            "name": "Rain today",
+            "value": "1 to 2 inches possible",
+            "source": "National Weather Service",
+            "url": "https://api.weather.gov/gridpoints/CTP/69,57/forecast"
+          }
+        ],
+        "facts": [
+          {
+            "cat": "Tonight",
+            "text": "Open-Meteo has all three cloud layers at or near 100% from 3 to 8 PM, and the NWS expects 1 to 2 inches of rain today, so the light will simply fade to dark around 5:15 PM with no colour."
+          },
+          {
+            "cat": "New research",
+            "text": "Takashi Unuma of Japan's Meteorological Research Institute reported at EGU 2026 that in simulated storms, a moister lower atmosphere produced more small raindrops and more liquid water, while a steeper temperature drop with height produced larger drops. Drop size matters for sunsets too: big drops after a storm are what make bright rainbows when the Sun breaks through."
+          },
+          {
+            "cat": "Observing tip",
+            "text": "After a rainy day, watch the first clearing in the west: rain washes dust out of the low air, so the sunset that follows is often crisper and more golden than vividly red, and the clearing edge of the cloud can light up pink from below."
+          }
+        ],
+        "research": [
+          {
+            "title": "Moisture and stability controls on raindrop size distribution including breakup signature within convective clouds",
+            "url": "https://meetingorganizer.copernicus.org/EGU26/EGU26-376.html",
+            "source": "EGU General Assembly 2026",
+            "note": "What sets the size of raindrops like today's."
+          }
+        ]
+      },
+      {
+        "type": "iss",
+        "chance": 7,
+        "title": "Space station at 6:05 PM, poor pass",
+        "sub": "The station rises in the northwest at 6:05 PM and climbs to 27 degrees in the north-northeast before fading into Earth's shadow at 6:08 PM. At magnitude -2.7 it would be easy to see, but rain cloud hides it; Saturday's 62-degree pass at 6:06 PM is far better.",
+        "look": {
+          "bearing": 22,
+          "label": "North-northeast at 6:08 PM"
+        },
+        "params": {
+          "maxEl": 27
+        },
+        "conds": [
+          {
+            "name": "Pass height",
+            "val": "27 degrees",
+            "score": 0.6,
+            "note": "About a third of the way up the sky, so trees and hills to the north can block it."
+          },
+          {
+            "name": "Clear sky",
+            "val": "97% cloud around the pass",
+            "score": 0.127,
+            "note": "7Timer and Open-Meteo both have the sky fully covered at 6 PM, with a 92% NWS rain chance."
+          },
+          {
+            "name": "Brightness",
+            "val": "Magnitude -2.7",
+            "score": 0.9,
+            "note": "Brighter than any star, if there were a gap to see it through."
+          }
+        ],
+        "series": [
+          {
+            "label": "Highest point of upcoming evening passes",
+            "unit": "°",
+            "max": 90,
+            "source": "Heavens-Above",
+            "points": [
+              {
+                "t": "Nov 26",
+                "v": 27
+              },
+              {
+                "t": "Nov 27",
+                "v": 32
+              },
+              {
+                "t": "Nov 28",
+                "v": 62
+              },
+              {
+                "t": "Nov 29",
+                "v": 38
+              },
+              {
+                "t": "Nov 30",
+                "v": 44
+              },
+              {
+                "t": "Dec 1",
+                "v": 81
+              }
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "name": "Pass",
+            "value": "6:05:32 PM NW, highest 6:08:27 PM at 27° NNE",
+            "source": "Heavens-Above",
+            "url": "https://www.heavens-above.com/PassSummary.aspx?satid=25544&lat=40.79&lng=-77.86&loc=Unnamed&alt=350&tz=EST"
+          },
+          {
+            "name": "Brightness",
+            "value": "Magnitude -2.7",
+            "source": "Heavens-Above",
+            "url": "https://www.heavens-above.com/PassSummary.aspx?satid=25544&lat=40.79&lng=-77.86&loc=Unnamed&alt=350&tz=EST"
+          },
+          {
+            "name": "Cloud at 6 PM",
+            "value": "Low 100%, mid 88%, high 100%",
+            "source": "Open-Meteo",
+            "url": "https://api.open-meteo.com/v1/forecast?latitude=40.79&longitude=-77.86&daily=sunrise,sunset&hourly=cloud_cover_low,cloud_cover_mid,cloud_cover_high&timezone=America%2FNew_York&forecast_days=2"
+          },
+          {
+            "name": "Next good pass",
+            "value": "Sat Nov 28, 6:06 PM, 62° NNE, magnitude -3.8",
+            "source": "Heavens-Above",
+            "url": "https://www.heavens-above.com/PassSummary.aspx?satid=25544&lat=40.79&lng=-77.86&loc=Unnamed&alt=350&tz=EST"
+          }
+        ],
+        "facts": [
+          {
+            "cat": "Tonight",
+            "text": "Heavens-Above lists ten visible evening passes between tonight and December 3. The best are Saturday at 6:06 PM (62 degrees, magnitude -3.8) and Tuesday, December 1 at 5:18 PM, when the station climbs to 81 degrees, nearly overhead."
+          },
+          {
+            "cat": "New research",
+            "text": "NASA's 2025 station results summary, published May 21, 2026, reported that a JAXA pack of all-solid-state lithium-ion cells worked outside the station for 434 days with stable behaviour and only a 2% loss in capacity, a step toward safer batteries for the Moon and Mars."
+          },
+          {
+            "cat": "Did you know",
+            "text": "In the same NASA summary, five experienced astronaut pilots flew simulated aircraft landings before and after their station missions. Back on Earth they touched down faster and made more navigation errors, though most were back to normal on a second try the same day."
+          }
+        ],
+        "research": [
+          {
+            "title": "NASA Highlights 2025 International Space Station Science Results",
+            "url": "https://www.nasa.gov/centers-and-facilities/nasa-highlights-2025-international-space-station-science-results/",
+            "source": "NASA",
+            "note": "May 2026 summary of results from experiments on the station."
+          }
+        ]
+      },
+      {
+        "type": "stars",
+        "chance": 2,
+        "title": "Poor night for stargazing",
+        "sub": "Saturn sits in the southeast after sunset and Mars, Jupiter and Regulus gather high in the south before dawn, but 7Timer has the sky fully clouded with rain all night and a 94% lit Moon rises in the evening. Save it for the November 30 pre-dawn grouping.",
+        "look": {
+          "bearing": 180,
+          "label": "South before dawn, for Mars, Jupiter and Regulus"
+        },
+        "params": {
+          "cloud": 97,
+          "moon": 94,
+          "planets": [
+            "Saturn",
+            "Jupiter",
+            "Mars"
+          ],
+          "clarity": 1
+        },
+        "conds": [
+          {
+            "name": "Clear sky",
+            "val": "97% cloud, 7 PM to 4 AM",
+            "score": 0.127,
+            "note": "7Timer keeps its worst cloud class from 4 PM through 7 AM, and the NWS has rain showers most of the night."
+          },
+          {
+            "name": "Moonlight",
+            "val": "94% lit, up from mid-evening",
+            "score": 0.577,
+            "note": "Even through a break, the waning gibbous Moon would wash out all but the brightest stars."
+          },
+          {
+            "name": "Clear air",
+            "val": "Transparency 8 of 8, the murkiest",
+            "score": 0.3,
+            "note": "The air is full of rain and moisture at every level."
+          }
+        ],
+        "series": [
+          {
+            "label": "Cloud cover tonight",
+            "unit": "%",
+            "max": 100,
+            "source": "7Timer",
+            "points": [
+              {
+                "t": "4 PM",
+                "v": 97
+              },
+              {
+                "t": "7 PM",
+                "v": 97
+              },
+              {
+                "t": "10 PM",
+                "v": 97
+              },
+              {
+                "t": "1 AM",
+                "v": 97
+              },
+              {
+                "t": "4 AM",
+                "v": 97
+              },
+              {
+                "t": "7 AM",
+                "v": 97
+              }
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "name": "Cloud cover",
+            "value": "97% (class 9 of 9) at 7 PM, 10 PM, 1 AM and 4 AM",
+            "source": "7Timer",
+            "url": "https://www.7timer.info/bin/astro.php?lon=-77.86&lat=40.79&ac=0&unit=metric&output=json&tzshift=0"
+          },
+          {
+            "name": "Transparency",
+            "value": "8 of 8 all night",
+            "source": "7Timer",
+            "url": "https://www.7timer.info/bin/astro.php?lon=-77.86&lat=40.79&ac=0&unit=metric&output=json&tzshift=0"
+          },
+          {
+            "name": "Mars to Regulus",
+            "value": "1.7° before dawn",
+            "source": "When the Curves Line Up",
+            "url": "https://whenthecurveslineup.com/2026/11/17/2026-november-26-rare-mars-regulus-triple-conjunction-begins/"
+          },
+          {
+            "name": "Rain tonight",
+            "value": "3/4 to 1 inch possible",
+            "source": "National Weather Service",
+            "url": "https://api.weather.gov/gridpoints/CTP/69,57/forecast"
+          }
+        ],
+        "facts": [
+          {
+            "cat": "Tonight",
+            "text": "Behind the rain, Mars sits 1.7 degrees above Regulus this morning with Jupiter 3.6 degrees from the star, close enough for all three to share one binocular view, high in the south before dawn."
+          },
+          {
+            "cat": "New research",
+            "text": "A NASA JPL study released September 21, 2026 used Perseverance's SuperCam laser on more than 185 rock targets along Jezero Crater's rim. The 'Margin Unit', long thought to be lake sediment, turned out to be volcanic rock altered by water at least three separate times, a crossroads of lakes, groundwater and hot fluids on early Mars."
+          },
+          {
+            "cat": "Did you know",
+            "text": "A triple conjunction like the Mars-Regulus series that starts today needs the planet to loop backward near opposition. According to When the Curves Line Up, the next Mars-Regulus triple will not come until the 2058-59 appearance."
+          }
+        ],
+        "research": [
+          {
+            "title": "NASA Discovery Reveals Complex Water Systems on Early Mars",
+            "url": "https://www.jpl.nasa.gov/news/nasa-discovery-reveals-complex-water-systems-on-early-mars/",
+            "source": "NASA JPL",
+            "note": "New results on the planet now passing Regulus."
+          },
+          {
+            "title": "2026, November 26: Rare Mars-Regulus Triple Conjunction Begins",
+            "url": "https://whenthecurveslineup.com/2026/11/17/2026-november-26-rare-mars-regulus-triple-conjunction-begins/",
+            "source": "When the Curves Line Up",
+            "note": "Dates and separations for the three Mars-Regulus meetings."
+          }
+        ]
+      },
+      {
+        "type": "aurora",
+        "chance": 1,
+        "title": "Aurora very unlikely despite a minor storm",
+        "sub": "SWPC expects a minor G1 storm from a coronal hole stream, with Kp reaching 5 around 4-7 PM and again 10 PM to 1 AM. That is well short of the 7 usually needed this far south, and rain cloud covers the sky.",
+        "look": {
+          "bearing": 0,
+          "label": "North, low over the horizon"
+        },
+        "params": {
+          "kp": 5.0,
+          "cloud": 97,
+          "moon": 94
+        },
+        "conds": [
+          {
+            "name": "Storm strength",
+            "val": "Kp 5.0 at most after dark (G1)",
+            "score": 0.1,
+            "note": "A G1 storm usually brings aurora only to the northern tier of states and Canada."
+          },
+          {
+            "name": "Clear sky",
+            "val": "97% cloud, 7 PM to 4 AM",
+            "score": 0.127,
+            "note": "Even a strong display would be hidden behind tonight's rain deck."
+          },
+          {
+            "name": "Moonlight",
+            "val": "94% lit",
+            "score": 0.812,
+            "note": "A nearly full Moon would wash out a faint glow."
+          }
+        ],
+        "series": [
+          {
+            "label": "Kp forecast, 3-hour blocks",
+            "unit": "Kp",
+            "max": 9,
+            "threshold": 7,
+            "thresholdLabel": "needed at 41N",
+            "source": "NOAA SWPC",
+            "points": [
+              {
+                "t": "4 PM",
+                "v": 5.0
+              },
+              {
+                "t": "7 PM",
+                "v": 4.33
+              },
+              {
+                "t": "10 PM",
+                "v": 5.0
+              },
+              {
+                "t": "1 AM",
+                "v": 3.67
+              },
+              {
+                "t": "4 AM",
+                "v": 3.0
+              },
+              {
+                "t": "7 AM",
+                "v": 2.67
+              }
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "name": "Max Kp after dark",
+            "value": "5.00 (G1), 4-7 PM and 10 PM-1 AM",
+            "source": "NOAA SWPC",
+            "url": "https://services.swpc.noaa.gov/products/noaa-planetary-k-index-forecast.json"
+          },
+          {
+            "name": "3-day outlook",
+            "value": "G1 likely Nov 26-27 from a coronal hole high-speed stream",
+            "source": "NOAA SWPC",
+            "url": "https://services.swpc.noaa.gov/text/3-day-forecast.txt"
+          },
+          {
+            "name": "Cloud cover",
+            "value": "97% all night",
+            "source": "7Timer",
+            "url": "https://www.7timer.info/bin/astro.php?lon=-77.86&lat=40.79&ac=0&unit=metric&output=json&tzshift=0"
+          }
+        ],
+        "facts": [
+          {
+            "cat": "Tonight",
+            "text": "SWPC's 3-day forecast blames tonight's minor storm on a high-speed stream from a coronal hole, and has Kp easing to about 3 to 3.7 on November 28, so this is a short, modest disturbance rather than the start of a big one."
+          },
+          {
+            "cat": "New research",
+            "text": "New Mexico State University graduate student Khagendra Katuwal studied 70 coronal holes with NASA's Solar Dynamics Observatory and found about 88% had a strong imbalance between their magnetic polarities, the open-field signature linked to fast solar wind like tonight's. The work appeared in The Astrophysical Journal and was reported in March 2026."
+          },
+          {
+            "cat": "Did you know",
+            "text": "Coronal holes can last for several solar rotations, so a stream that stirs up Earth's magnetic field now often returns about 27 days later. That makes these storms some of the easiest to forecast weeks ahead."
+          }
+        ],
+        "research": [
+          {
+            "title": "NMSU astronomy student's research on coronal holes improves space weather forecasting",
+            "url": "https://newsroom.nmsu.edu/news/nmsu-astronomy-student-s-research-on-coronal-holes-improves-space-weather-forecasting/s/bb3222af-0d64-4162-9ed2-8e159ac6a9c4",
+            "source": "New Mexico State University",
+            "note": "Where fast solar wind streams like tonight's come from."
+          }
+        ]
+      }
+    ],
+    "upcoming": [
+      {
+        "date": "Nov 28",
+        "name": "Bright space station pass",
+        "note": "6:06 PM from the northwest, climbing to 62 degrees at magnitude -3.8; the NWS has Saturday turning partly sunny."
+      },
+      {
+        "date": "Nov 30",
+        "name": "Moon, Jupiter, Mars and Regulus",
+        "note": "Before dawn the four gather within about 5 degrees high in the south, with the Moon about 60% lit."
+      },
+      {
+        "date": "Dec 1",
+        "name": "Overhead space station pass",
+        "note": "5:18 PM, peaking at 81 degrees in the southwest at magnitude -3.7."
+      },
+      {
+        "date": "Dec 10",
+        "name": "Saturn ends retrograde",
+        "note": "Saturn stops its backward drift and resumes eastward motion in the evening sky."
+      },
+      {
+        "date": "Dec 13-14",
+        "name": "Geminids peak",
+        "note": "Usually the year's strongest shower, with the Moon only 15% lit."
+      }
+    ],
+    "ideas": [
+      {
+        "title": "Show the next likely clear night from the multi-day cloud forecast when tonight is overcast",
+        "kind": "feature"
+      }
+    ],
+    "sourceFailures": []
+  },
+  {
     "date": "2026-11-25",
     "checkedLabel": "Wed Nov 25, 6:00 AM ET",
     "place": "State College, PA",
