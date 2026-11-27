@@ -1,5 +1,914 @@
 [
   {
+    "date": "2026-11-27",
+    "checkedLabel": "Fri Nov 27, 6:00 AM ET",
+    "place": "State College, PA",
+    "placeId": "state-college-pa",
+    "lat": 40.79,
+    "lon": -77.86,
+    "summary": "Another overcast night: rain showers taper off this evening, but a solid low cloud deck stays put until after dawn Saturday.",
+    "featured": "iss",
+    "pick": "Tonight stays clouded over, so save your sky time for Saturday at 6:06 PM, when the space station climbs from the northwest to 61 degrees in the north-northeast at magnitude -3.8; 7Timer has the cloud starting to break up Saturday evening.",
+    "next": {
+      "name": "Bright space station pass",
+      "date": "2026-11-28"
+    },
+    "sky": {
+      "moon": {
+        "phase": "Waning gibbous",
+        "lit": 88,
+        "note": "Rises in the evening, around 8 PM, and is up the rest of the night, but stays hidden above tonight's cloud."
+      },
+      "items": [
+        {
+          "name": "Saturn",
+          "when": "Evening",
+          "where": "Southeast after sunset",
+          "note": "Less than halfway up an hour after sunset; a small telescope shows the rings and the moon Titan."
+        },
+        {
+          "name": "Jupiter",
+          "when": "Before dawn",
+          "where": "High in the south",
+          "note": "About 3.6 degrees from the star Regulus in Leo."
+        },
+        {
+          "name": "Mars",
+          "when": "Before dawn",
+          "where": "High in the south, just east of Regulus",
+          "note": "About 1.8 degrees from Regulus and 4.2 from Jupiter, so all three fit in one binocular view."
+        },
+        {
+          "name": "Venus",
+          "when": "Before dawn",
+          "where": "Southeast, 3.6 degrees left of Spica",
+          "note": "The brightest point in the morning sky, a 25% lit crescent in a telescope."
+        },
+        {
+          "name": "Mercury",
+          "when": "About an hour before sunrise",
+          "where": "Low in the east-southeast, about 5 degrees up",
+          "note": "Bright but deep in twilight, so binoculars help."
+        },
+        {
+          "name": "Comet 161P/Hartley-IRAS",
+          "when": "Early evening",
+          "where": "About 30 degrees up in the west around 7 PM, in Sagitta",
+          "note": "At perihelion today but only magnitude 10 to 11, so it needs a telescope of about 4 inches."
+        }
+      ]
+    },
+    "quiz": {
+      "q": "Soyuz T-3, launched on this date in 1980 to repair the Salyut 6 space station, was the first Soyuz to carry three cosmonauts since what?",
+      "options": [
+        "The Soyuz 11 accident in 1971",
+        "The Apollo-Soyuz docking in 1975",
+        "Yuri Gagarin's flight in 1961",
+        "The launch of Mir in 1986"
+      ],
+      "answer": 0,
+      "explain": "After the three-man Soyuz 11 crew died in 1971, Soyuz flew with two cosmonauts until Soyuz T-3 carried Kizim, Makarov and Strekalov on November 27, 1980."
+    },
+    "events": [
+      {
+        "type": "sunset",
+        "chance": 8,
+        "title": "Gray sunset at 4:45 PM under low cloud",
+        "sub": "The Sun sets at 4:45 PM behind a full low and mid cloud deck, with NWS rain showers likely through late afternoon. With no gap on the western horizon, expect the light simply to fade.",
+        "look": {
+          "bearing": 238,
+          "label": "Southwest at 4:45 PM"
+        },
+        "params": {
+          "highCloud": 0
+        },
+        "conds": [
+          {
+            "name": "Cloud to light up",
+            "val": "97% total; 100% low and mid, 0% high at 4-5 PM",
+            "score": 0.3,
+            "note": "Colour comes from high cloud lit from below, and tonight there is none, only a thick low deck that blocks the Sun."
+          },
+          {
+            "name": "Dry at sunset",
+            "val": "66% rain chance at 4 PM, 40% at 5 PM",
+            "score": 0.4,
+            "note": "Rain showers are likely until about sunset and taper off during the evening."
+          },
+          {
+            "name": "Forecast confidence",
+            "val": "Rough guide",
+            "score": 0.7,
+            "note": "This rating uses total cloud only and is a rough guide."
+          }
+        ],
+        "series": [
+          {
+            "label": "Rain chance this evening",
+            "unit": "%",
+            "max": 100,
+            "source": "National Weather Service",
+            "points": [
+              {
+                "t": "4 PM",
+                "v": 66
+              },
+              {
+                "t": "5 PM",
+                "v": 40
+              },
+              {
+                "t": "6 PM",
+                "v": 35
+              },
+              {
+                "t": "7 PM",
+                "v": 24
+              },
+              {
+                "t": "8 PM",
+                "v": 8
+              }
+            ]
+          },
+          {
+            "label": "Low cloud this evening",
+            "unit": "%",
+            "max": 100,
+            "source": "Open-Meteo",
+            "points": [
+              {
+                "t": "3 PM",
+                "v": 100
+              },
+              {
+                "t": "4 PM",
+                "v": 100
+              },
+              {
+                "t": "5 PM",
+                "v": 100
+              },
+              {
+                "t": "6 PM",
+                "v": 100
+              },
+              {
+                "t": "7 PM",
+                "v": 100
+              }
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "name": "Sunset",
+            "value": "4:45 PM",
+            "source": "Open-Meteo",
+            "url": "https://api.open-meteo.com/v1/forecast?latitude=40.79&longitude=-77.86&daily=sunrise,sunset&hourly=cloud_cover_low,cloud_cover_mid,cloud_cover_high&timezone=America%2FNew_York&forecast_days=2"
+          },
+          {
+            "name": "Cloud at 4-5 PM",
+            "value": "Low 100%, mid 100%, high 0%",
+            "source": "Open-Meteo",
+            "url": "https://api.open-meteo.com/v1/forecast?latitude=40.79&longitude=-77.86&daily=sunrise,sunset&hourly=cloud_cover_low,cloud_cover_mid,cloud_cover_high&timezone=America%2FNew_York&forecast_days=2"
+          },
+          {
+            "name": "Total cloud at 4 PM",
+            "value": "97% (7Timer level 9), rain",
+            "source": "7Timer",
+            "url": "https://www.7timer.info/bin/astro.php?lon=-77.86&lat=40.79&ac=0&unit=metric&output=json&tzshift=0"
+          },
+          {
+            "name": "Rain chance",
+            "value": "66% at 4 PM, 40% at 5 PM",
+            "source": "National Weather Service",
+            "url": "https://api.weather.gov/gridpoints/CTP/69,57/forecast/hourly"
+          }
+        ],
+        "facts": [
+          {
+            "cat": "Tonight",
+            "text": "Open-Meteo has no high cloud at all over State College at sunset, just a complete low and mid deck, which is the worst mix for colour: nothing is left high enough to catch the Sun's last light."
+          },
+          {
+            "cat": "New research",
+            "text": "In July 2026, ITV News traced a week of vivid UK sunrises and sunsets to Canadian wildfire smoke lifted several kilometres up and carried thousands of miles across the Atlantic; smoke that high can deepen sunset colour even with no weather front nearby."
+          },
+          {
+            "cat": "How it works",
+            "text": "Smoke particles are much larger than air molecules, so they scatter all colours more evenly instead of favouring blue, and they absorb much of the blue and green; the reds and oranges left over dominate when the Sun is low and its light crosses the most air."
+          }
+        ],
+        "research": [
+          {
+            "title": "Why the UK's sunrises and sunsets have looked so spectacular this week",
+            "url": "https://www.itv.com/news/2026-07-22/why-the-uks-sunrises-and-sunsets-have-looked-so-spectacular-this-week",
+            "source": "ITV News",
+            "note": "How high-altitude wildfire smoke from Canada coloured sunsets an ocean away in July 2026."
+          }
+        ]
+      },
+      {
+        "type": "iss",
+        "chance": 6,
+        "title": "Space station at 6:54 PM, poor pass",
+        "sub": "Two passes tonight, the higher at 6:54 PM rising from the northwest to 32 degrees in the west-northwest, where it fades into Earth's shadow. A full low cloud deck should hide it; Saturday's 61-degree pass is the one to plan for.",
+        "look": {
+          "bearing": 292,
+          "label": "West-northwest at 6:56 PM"
+        },
+        "params": {
+          "maxEl": 32
+        },
+        "conds": [
+          {
+            "name": "Pass height",
+            "val": "32 degrees",
+            "score": 0.6,
+            "note": "About a third of the way up, and it vanishes into Earth's shadow at its highest point."
+          },
+          {
+            "name": "Clear sky",
+            "val": "97% cloud around the pass",
+            "score": 0.127,
+            "note": "7Timer and Open-Meteo both have the sky fully covered at 7 PM, with a 24-35% NWS shower chance."
+          },
+          {
+            "name": "Brightness",
+            "val": "Magnitude -2.2",
+            "score": 0.85,
+            "note": "Brighter than any star, if a gap opened."
+          }
+        ],
+        "series": [
+          {
+            "label": "Highest point of upcoming evening passes",
+            "unit": "°",
+            "max": 90,
+            "source": "Heavens-Above",
+            "points": [
+              {
+                "t": "Nov 27",
+                "v": 32
+              },
+              {
+                "t": "Nov 28",
+                "v": 61
+              },
+              {
+                "t": "Nov 29",
+                "v": 38
+              },
+              {
+                "t": "Nov 30",
+                "v": 45
+              },
+              {
+                "t": "Dec 1",
+                "v": 81
+              },
+              {
+                "t": "Dec 2",
+                "v": 16
+              },
+              {
+                "t": "Dec 3",
+                "v": 26
+              }
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "name": "Pass",
+            "value": "6:54:00 PM NW, highest 6:55:57 PM at 32° WNW (enters shadow)",
+            "source": "Heavens-Above",
+            "url": "https://www.heavens-above.com/PassSummary.aspx?satid=25544&lat=40.79&lng=-77.86&loc=Unnamed&alt=350&tz=EST"
+          },
+          {
+            "name": "Earlier pass",
+            "value": "5:17:38 PM NNW, highest 21° NNE, magnitude -2.2",
+            "source": "Heavens-Above",
+            "url": "https://www.heavens-above.com/PassSummary.aspx?satid=25544&lat=40.79&lng=-77.86&loc=Unnamed&alt=350&tz=EST"
+          },
+          {
+            "name": "Brightness",
+            "value": "Magnitude -2.2",
+            "source": "Heavens-Above",
+            "url": "https://www.heavens-above.com/PassSummary.aspx?satid=25544&lat=40.79&lng=-77.86&loc=Unnamed&alt=350&tz=EST"
+          },
+          {
+            "name": "Cloud at 7 PM",
+            "value": "Low 100%, mid 0%, high 0%",
+            "source": "Open-Meteo",
+            "url": "https://api.open-meteo.com/v1/forecast?latitude=40.79&longitude=-77.86&daily=sunrise,sunset&hourly=cloud_cover_low,cloud_cover_mid,cloud_cover_high&timezone=America%2FNew_York&forecast_days=2"
+          },
+          {
+            "name": "Next good pass",
+            "value": "Sat Nov 28, 6:05:58 PM, 61° NNE, magnitude -3.8",
+            "source": "Heavens-Above",
+            "url": "https://www.heavens-above.com/PassSummary.aspx?satid=25544&lat=40.79&lng=-77.86&loc=Unnamed&alt=350&tz=EST"
+          }
+        ],
+        "facts": [
+          {
+            "cat": "Tonight",
+            "text": "Tonight's 6:54 PM pass ends at its highest point, 32 degrees up in the west-northwest, because the station slides into Earth's shadow there; behind a full low cloud deck, though, it will not be seen."
+          },
+          {
+            "cat": "New research",
+            "text": "NASA reported in April 2026 that protein crystal growth experiments on the space station, run with Merck scientists, helped shape a new under-the-skin injection of the cancer drug pembrolizumab, which the FDA approved as a time-saving alternative to an intravenous infusion."
+          },
+          {
+            "cat": "How it works",
+            "text": "The station shines only by reflected sunlight, so a pass can end in mid-sky: once the station crosses into Earth's shadow it simply fades out, which is why tonight's later pass stops at 32 degrees instead of setting."
+          },
+          {
+            "cat": "On this day",
+            "text": "On November 27, 1980, Soyuz T-3 launched with Leonid Kizim, Oleg Makarov and Gennady Strekalov to refurbish the Salyut 6 station, the first Soyuz to carry three cosmonauts since the Soyuz 11 accident in 1971; they spent nearly 13 days in orbit."
+          }
+        ],
+        "research": [
+          {
+            "title": "Space Station Research Informs New FDA-Approved Cancer Therapy",
+            "url": "https://svs.gsfc.nasa.gov/31386",
+            "source": "NASA Scientific Visualization Studio",
+            "note": "Station microgravity crystal work behind a new form of a widely used cancer drug, April 2026."
+          },
+          {
+            "title": "Soyuz T-3",
+            "url": "https://en.wikipedia.org/wiki/Soyuz_T-3",
+            "source": "Wikipedia",
+            "note": "The 1980 repair mission to Salyut 6 launched on this date."
+          }
+        ]
+      },
+      {
+        "type": "fog",
+        "chance": 4,
+        "title": "Valley fog very unlikely at sunrise",
+        "sub": "The air is close to saturated by 8 AM, but a 9-13 mph breeze keeps it stirred and the low cloud deck stops the ground from cooling, so expect gray overcast rather than valley fog at the 7:13 AM sunrise.",
+        "look": {
+          "bearing": 90,
+          "label": "Down into the valleys from a ridge at sunrise"
+        },
+        "params": {
+          "spreadF": 1,
+          "wind": 13,
+          "cloud": 97
+        },
+        "conds": [
+          {
+            "name": "Air near saturation",
+            "val": "1°F gap (37/36°F at 8 AM)",
+            "score": 0.95,
+            "note": "Temperature and dew point sit within 1-3°F all night, so moisture is not the problem."
+          },
+          {
+            "name": "Light wind",
+            "val": "13 mph at 8 AM; 9-10 mph overnight",
+            "score": 0.35,
+            "note": "Fog needs calm air to settle in the valleys; this breeze mixes it away."
+          },
+          {
+            "name": "Clear sky",
+            "val": "97% cloud all night",
+            "score": 0.127,
+            "note": "7Timer has the sky fully covered from 4 PM to 7 AM, and Open-Meteo has 94-100% low cloud every hour."
+          }
+        ],
+        "series": [
+          {
+            "label": "Temperature minus dew point",
+            "unit": "°F",
+            "max": 10,
+            "source": "National Weather Service",
+            "points": [
+              {
+                "t": "8 PM",
+                "v": 3
+              },
+              {
+                "t": "11 PM",
+                "v": 4
+              },
+              {
+                "t": "2 AM",
+                "v": 3
+              },
+              {
+                "t": "5 AM",
+                "v": 2
+              },
+              {
+                "t": "8 AM",
+                "v": 1
+              }
+            ]
+          },
+          {
+            "label": "Wind speed overnight",
+            "unit": "mph",
+            "max": 25,
+            "source": "National Weather Service",
+            "points": [
+              {
+                "t": "5 PM",
+                "v": 13
+              },
+              {
+                "t": "8 PM",
+                "v": 12
+              },
+              {
+                "t": "11 PM",
+                "v": 10
+              },
+              {
+                "t": "2 AM",
+                "v": 9
+              },
+              {
+                "t": "5 AM",
+                "v": 10
+              },
+              {
+                "t": "8 AM",
+                "v": 13
+              }
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "name": "Smallest temp minus dew point, midnight to 8 AM",
+            "value": "1°F (37/36°F at 8 AM)",
+            "source": "National Weather Service",
+            "url": "https://api.weather.gov/gridpoints/CTP/69,57/forecast/hourly"
+          },
+          {
+            "name": "Wind at that time",
+            "value": "13 mph",
+            "source": "National Weather Service",
+            "url": "https://api.weather.gov/gridpoints/CTP/69,57/forecast/hourly"
+          },
+          {
+            "name": "Low cloud before dawn",
+            "value": "100% at 5 AM, 95% at 7 AM",
+            "source": "Open-Meteo",
+            "url": "https://api.open-meteo.com/v1/forecast?latitude=40.79&longitude=-77.86&daily=sunrise,sunset&hourly=cloud_cover_low,cloud_cover_mid,cloud_cover_high&timezone=America%2FNew_York&forecast_days=2"
+          },
+          {
+            "name": "Sunrise",
+            "value": "7:13 AM Sat",
+            "source": "Open-Meteo",
+            "url": "https://api.open-meteo.com/v1/forecast?latitude=40.79&longitude=-77.86&daily=sunrise,sunset&hourly=cloud_cover_low,cloud_cover_mid,cloud_cover_high&timezone=America%2FNew_York&forecast_days=2"
+          }
+        ],
+        "facts": [
+          {
+            "cat": "Tonight",
+            "text": "The NWS keeps the temperature-dew point gap at just 1-4°F all night, enough moisture for fog, but the wind never drops below 9 mph, so any mist stays mixed through the air instead of pooling in the valleys."
+          },
+          {
+            "cat": "New research",
+            "text": "A 2026 EGU study from Shanghai's ecological forecasting centre built a physics-informed deep learning model for rare low-visibility events that cut false alarms and did best at coastal fog-prone sites; visibility trends, the daily cycle and north-south wind were its most useful clues."
+          },
+          {
+            "cat": "Observing tip",
+            "text": "To spot a fog morning ahead of time, read an hourly forecast for two things at once: temperature and dew point within about 2°F, and wind under about 5 mph. Tonight has the first but not the second."
+          }
+        ],
+        "research": [
+          {
+            "title": "A Physics-Informed Deep Learning Framework for Enhancing Rare Low-Visibility Event Prediction",
+            "url": "https://meetingorganizer.copernicus.org/EGU26/EGU26-2929.html",
+            "source": "EGU General Assembly 2026",
+            "note": "Machine learning for fog nowcasting, with the weather clues it relied on most."
+          }
+        ]
+      },
+      {
+        "type": "stars",
+        "chance": 2,
+        "title": "Poor night for stargazing",
+        "sub": "A solid low cloud deck covers State College all night, so Saturn in the southeast after sunset and the Jupiter-Mars-Regulus group before dawn stay hidden. An 88% lit Moon would wash out faint stars even if it cleared.",
+        "look": {
+          "bearing": 135,
+          "label": "Southeast after dark, for Saturn"
+        },
+        "params": {
+          "cloud": 97,
+          "moon": 88,
+          "planets": [
+            "Saturn",
+            "Jupiter",
+            "Mars"
+          ],
+          "clarity": 1
+        },
+        "conds": [
+          {
+            "name": "Clear sky",
+            "val": "97% cloud all night",
+            "score": 0.127,
+            "note": "7Timer has the sky fully covered from 4 PM to 7 AM, and Open-Meteo has 94-100% low cloud every hour."
+          },
+          {
+            "name": "Moonlight",
+            "val": "88% lit, up from about 8 PM",
+            "score": 0.604,
+            "note": "A bright waning gibbous Moon rises in the evening and lights the sky the rest of the night."
+          },
+          {
+            "name": "Clear air",
+            "val": "Transparency 8 of 8 (worst)",
+            "score": 0.3,
+            "note": "7Timer rates the air as murky as it gets, with rain and low cloud."
+          }
+        ],
+        "series": [
+          {
+            "label": "Cloud cover tonight",
+            "unit": "%",
+            "max": 100,
+            "source": "7Timer",
+            "points": [
+              {
+                "t": "4 PM",
+                "v": 97
+              },
+              {
+                "t": "7 PM",
+                "v": 97
+              },
+              {
+                "t": "10 PM",
+                "v": 97
+              },
+              {
+                "t": "1 AM",
+                "v": 97
+              },
+              {
+                "t": "4 AM",
+                "v": 97
+              },
+              {
+                "t": "7 AM",
+                "v": 97
+              }
+            ]
+          },
+          {
+            "label": "Low cloud tonight",
+            "unit": "%",
+            "max": 100,
+            "source": "Open-Meteo",
+            "points": [
+              {
+                "t": "5 PM",
+                "v": 100
+              },
+              {
+                "t": "8 PM",
+                "v": 94
+              },
+              {
+                "t": "11 PM",
+                "v": 100
+              },
+              {
+                "t": "2 AM",
+                "v": 100
+              },
+              {
+                "t": "5 AM",
+                "v": 100
+              },
+              {
+                "t": "8 AM",
+                "v": 100
+              }
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "name": "Cloud, 7 PM to 7 AM",
+            "value": "97% every 3 hours",
+            "source": "7Timer",
+            "url": "https://www.7timer.info/bin/astro.php?lon=-77.86&lat=40.79&ac=0&unit=metric&output=json&tzshift=0"
+          },
+          {
+            "name": "Transparency",
+            "value": "8 of 8",
+            "source": "7Timer",
+            "url": "https://www.7timer.info/bin/astro.php?lon=-77.86&lat=40.79&ac=0&unit=metric&output=json&tzshift=0"
+          },
+          {
+            "name": "Moonrise",
+            "value": "7:53 PM (Astronomy.com table for 40N)",
+            "source": "Astronomy.com",
+            "url": "https://www.astronomy.com/observing/the-sky-today-friday-november-27-2026/"
+          },
+          {
+            "name": "Planets",
+            "value": "Saturn evening; Jupiter, Mars, Venus, Mercury before dawn",
+            "source": "When the Curves Line Up",
+            "url": "https://whenthecurveslineup.com/2026/11/18/2026-november-27-todays-notes-the-moon-and-five-planets/"
+          },
+          {
+            "name": "Comet 161P",
+            "value": "Magnitude 10-11, about 30° up in the west at 7 PM",
+            "source": "Astronomy.com",
+            "url": "https://www.astronomy.com/observing/the-sky-today-friday-november-27-2026/"
+          }
+        ],
+        "facts": [
+          {
+            "cat": "Tonight",
+            "text": "7Timer gives every 3-hour block from 4 PM to 7 AM its top cloud level and worst transparency, and Open-Meteo shows only a brief dip to 94% low cloud at 8 PM, so there is no window to wait for tonight."
+          },
+          {
+            "cat": "New research",
+            "text": "In a study published October 28, 2026, astronomers using preview data from the Rubin Observatory found Rubin-GC1, a star cluster on the far side of the Milky Way hidden behind dust, and Aquarius IV, a faint dark-matter-dominated satellite galaxy far out in the Milky Way's halo."
+          },
+          {
+            "cat": "Observing tip",
+            "text": "Comet 161P/Hartley-IRAS is at perihelion today, its closest to the Sun, but only magnitude 10 to 11; on the next clear evening, a 4-inch telescope aimed about 2 degrees southwest of the Coathanger asterism in the west should show its small green glow."
+          }
+        ],
+        "research": [
+          {
+            "title": "Rubin Observatory finds new Milky Way satellites",
+            "url": "https://www.washington.edu/news/2026/11/05/rubin-observatory-milky-way-satellites/",
+            "source": "University of Washington",
+            "note": "Two new ultra-faint objects from early Rubin data, November 2026."
+          },
+          {
+            "title": "The Sky Today on Friday, November 27",
+            "url": "https://www.astronomy.com/observing/the-sky-today-friday-november-27-2026/",
+            "source": "Astronomy.com",
+            "note": "Finder notes for comet 161P/Hartley-IRAS at perihelion."
+          }
+        ]
+      },
+      {
+        "type": "aurora",
+        "chance": 1,
+        "title": "Aurora very unlikely",
+        "sub": "NOAA's forecast tops out near Kp 3.7 this evening, far below the Kp 7 or so needed to see aurora from central Pennsylvania, and the sky is overcast anyway.",
+        "look": {
+          "bearing": 0,
+          "label": "North, low over the horizon"
+        },
+        "params": {
+          "kp": 3.67,
+          "cloud": 97,
+          "moon": 88
+        },
+        "conds": [
+          {
+            "name": "Storm strength",
+            "val": "Kp 3.67 max",
+            "score": 0.03,
+            "note": "A coronal hole stream is stirring the field, but only to unsettled levels tonight."
+          },
+          {
+            "name": "Clear sky",
+            "val": "97% cloud all night",
+            "score": 0.127,
+            "note": "7Timer has the sky fully covered from 4 PM to 7 AM, and Open-Meteo has 94-100% low cloud every hour."
+          },
+          {
+            "name": "Moonlight",
+            "val": "88% lit",
+            "score": 0.824,
+            "note": "A bright Moon would wash out a faint glow low in the north."
+          }
+        ],
+        "series": [
+          {
+            "label": "Kp forecast, 3-hour blocks",
+            "unit": "Kp",
+            "max": 9,
+            "threshold": 7,
+            "thresholdLabel": "needed at 41N",
+            "source": "NOAA SWPC",
+            "points": [
+              {
+                "t": "4 PM",
+                "v": 3.67
+              },
+              {
+                "t": "7 PM",
+                "v": 3.67
+              },
+              {
+                "t": "10 PM",
+                "v": 3.33
+              },
+              {
+                "t": "1 AM",
+                "v": 3.0
+              },
+              {
+                "t": "4 AM",
+                "v": 3.0
+              }
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "name": "Max Kp during dark hours",
+            "value": "3.67 (7-10 PM)",
+            "source": "NOAA SWPC",
+            "url": "https://services.swpc.noaa.gov/products/noaa-planetary-k-index-forecast.json"
+          },
+          {
+            "name": "3-day outlook",
+            "value": "Peak Kp 5 (G1) was due 06-09 UTC Nov 27, from a coronal hole high-speed stream",
+            "source": "NOAA SWPC",
+            "url": "https://services.swpc.noaa.gov/text/3-day-forecast.txt"
+          },
+          {
+            "name": "Cloud",
+            "value": "97% all night",
+            "source": "7Timer",
+            "url": "https://www.7timer.info/bin/astro.php?lon=-77.86&lat=40.79&ac=0&unit=metric&output=json&tzshift=0"
+          }
+        ],
+        "facts": [
+          {
+            "cat": "Tonight",
+            "text": "NOAA's 3-day forecast put the strongest activity, a possible minor G1 storm, at 1-4 AM this morning as a coronal hole high-speed stream arrived; by tonight Kp settles to about 3 to 3.7."
+          },
+          {
+            "cat": "New research",
+            "text": "A February 2026 study by Ping Zhu and colleagues compared simulated ballooning instability and plasmoid formation in the near-Earth magnetotail with THEMIS substorm onsets, matching the simulated currents to the growth and spacing of real auroral arcs."
+          },
+          {
+            "cat": "How it works",
+            "text": "NOAA's G scale begins at Kp 5, a G1 minor storm; each step on the Kp scale is roughly a doubling of disturbance, which is why central Pennsylvania needs a strong G3 storm, near Kp 7, before aurora shows here."
+          }
+        ],
+        "research": [
+          {
+            "title": "Auroral signatures of ballooning instability and plasmoid formation processes in the near-Earth magnetotail",
+            "url": "https://arxiv.org/abs/2602.05108",
+            "source": "arXiv",
+            "note": "Tests a leading idea for what triggers substorm brightening against real observations."
+          }
+        ]
+      },
+      {
+        "type": "frost",
+        "chance": 1,
+        "title": "Frost very unlikely at dawn",
+        "sub": "The NWS low is only 37°F around 6 AM, with a 10 mph breeze and a blanket of low cloud holding the warmth in, so lawns and windshields should just be damp.",
+        "look": null,
+        "params": {
+          "lowF": 37,
+          "wind": 10,
+          "cloud": 97
+        },
+        "conds": [
+          {
+            "name": "Cold enough",
+            "val": "Low 37°F at 6-8 AM",
+            "score": 0.15,
+            "note": "Several degrees too warm; frost needs surfaces at or below freezing."
+          },
+          {
+            "name": "Clear sky",
+            "val": "97% cloud all night",
+            "score": 0.127,
+            "note": "7Timer has the sky fully covered from 4 PM to 7 AM, and Open-Meteo has 94-100% low cloud every hour."
+          },
+          {
+            "name": "Light wind",
+            "val": "10 mph",
+            "score": 0.7,
+            "note": "A steady breeze keeps surfaces mixed with the warmer air above."
+          }
+        ],
+        "series": [
+          {
+            "label": "Temperature overnight",
+            "unit": "°F",
+            "max": 50,
+            "source": "National Weather Service",
+            "points": [
+              {
+                "t": "8 PM",
+                "v": 41
+              },
+              {
+                "t": "11 PM",
+                "v": 40
+              },
+              {
+                "t": "2 AM",
+                "v": 39
+              },
+              {
+                "t": "5 AM",
+                "v": 38
+              },
+              {
+                "t": "8 AM",
+                "v": 37
+              }
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "name": "Overnight low",
+            "value": "37°F at 6-8 AM",
+            "source": "National Weather Service",
+            "url": "https://api.weather.gov/gridpoints/CTP/69,57/forecast/hourly"
+          },
+          {
+            "name": "Wind at that time",
+            "value": "10 mph",
+            "source": "National Weather Service",
+            "url": "https://api.weather.gov/gridpoints/CTP/69,57/forecast/hourly"
+          },
+          {
+            "name": "Sunrise",
+            "value": "7:13 AM Sat",
+            "source": "Open-Meteo",
+            "url": "https://api.open-meteo.com/v1/forecast?latitude=40.79&longitude=-77.86&daily=sunrise,sunset&hourly=cloud_cover_low,cloud_cover_mid,cloud_cover_high&timezone=America%2FNew_York&forecast_days=2"
+          }
+        ],
+        "facts": [
+          {
+            "cat": "Tonight",
+            "text": "Overcast nights stay mild because the cloud sends heat back down; tonight the NWS lets the temperature slip only from 41°F to 37°F between evening and dawn."
+          },
+          {
+            "cat": "New research",
+            "text": "The University of Illinois team behind a 2026 Nature Physics frost study found that ice bridges between droplets lift off the surface once droplets bead up past a contact angle of about 105 degrees, and coatings that do this delayed frost on commercial finned-tube heat exchangers."
+          },
+          {
+            "cat": "Did you know",
+            "text": "Frost forms on objects that have cooled below freezing while the air just above stays warmer, which is why a car roof facing the open sky can frost over on a night when the thermometer never reaches 32°F."
+          }
+        ],
+        "research": [
+          {
+            "title": "Illinois researchers discover new mechanism to suppress frost spreading",
+            "url": "https://mechse.illinois.edu/news/85901",
+            "source": "University of Illinois Mechanical Science and Engineering",
+            "note": "Surface design that slows frost, with tests on heat pump hardware, May 2026."
+          }
+        ]
+      }
+    ],
+    "upcoming": [
+      {
+        "date": "Nov 28",
+        "name": "Bright space station pass",
+        "note": "6:06 PM from the northwest, climbing to 61 degrees in the north-northeast at magnitude -3.8, with cloud breaking up Saturday evening in 7Timer."
+      },
+      {
+        "date": "Nov 30",
+        "name": "Moon, Jupiter, Mars and Regulus",
+        "note": "Before dawn the four gather within about 5 degrees high in the south, with the Moon about 60% lit."
+      },
+      {
+        "date": "Dec 1",
+        "name": "Overhead space station pass",
+        "note": "5:18 PM, peaking at 81 degrees in the southwest at magnitude -3.7."
+      },
+      {
+        "date": "Dec 13-14",
+        "name": "Geminids peak",
+        "note": "Usually the year's strongest shower, with the radiant well up from about 10 PM and a 15% lit Moon."
+      },
+      {
+        "date": "Dec 21-22",
+        "name": "Ursids peak",
+        "note": "A modest 5-10 meteors an hour from comet 8P/Tuttle, under an 89% lit Moon."
+      }
+    ],
+    "ideas": [
+      {
+        "title": "Flag nights when 7Timer's precipitation type disagrees with the NWS hourly forecast (snow vs rain tonight)",
+        "kind": "data"
+      },
+      {
+        "title": "Telescope comet note for comets fainter than magnitude 8, such as 161P/Hartley-IRAS at perihelion",
+        "kind": "feature"
+      }
+    ],
+    "sourceFailures": []
+  },
+  {
     "date": "2026-11-26",
     "checkedLabel": "Thu Nov 26, 6:00 AM ET",
     "place": "State College, PA",
