@@ -1,5 +1,916 @@
 [
   {
+    "date": "2026-12-21",
+    "checkedLabel": "Mon Dec 21, 5:54 AM ET",
+    "place": "State College, PA",
+    "placeId": "state-college-pa",
+    "lat": 40.79,
+    "lon": -77.86,
+    "summary": "A clear, calm and cold solstice night under a 95%-lit Moon, with frost likely by dawn, a chance of valley fog, and the Ursid meteors at their peak but washed out by moonlight.",
+    "featured": "frost",
+    "pick": "At 11 PM look high in the south-southwest: the bright Moon sits just to the upper right of the Pleiades, with faint Uranus 5° away for binoculars. Then expect frost on windshields by dawn, as NWS has 27°F and calm air from 3 AM.",
+    "next": {
+      "name": "Cold Supermoon (full Moon)",
+      "date": "2026-12-23"
+    },
+    "sky": {
+      "moon": {
+        "phase": "Waxing gibbous",
+        "lit": 95,
+        "note": "Up from mid-afternoon until shortly before dawn; full on Dec 23 at 8:28 PM EST, per Astronomy.com."
+      },
+      "items": [
+        {
+          "name": "Saturn",
+          "when": "Evening",
+          "where": "South at dusk, sinking southwest",
+          "note": "Astronomy.com has it highest in the south around 6:30 PM this week."
+        },
+        {
+          "name": "Uranus",
+          "when": "Evening to late night",
+          "where": "Taurus, below the Moon's path",
+          "note": "The Moon passes 5° north of it at 11 PM; at magnitude 5.6 it needs binoculars, just below the midpoint between the Pleiades and Epsilon Tauri."
+        },
+        {
+          "name": "Jupiter and Mars",
+          "when": "Late evening to dawn",
+          "where": "East, with Regulus in Leo",
+          "note": "Astronomy.com lists a double shadow transit on Jupiter, Ganymede's and Io's shadows, after midnight on Dec 24."
+        },
+        {
+          "name": "Venus",
+          "when": "Before sunrise",
+          "where": "Southeast, about 25° up an hour before sunrise",
+          "note": "Magnitude -4.7 and 43% lit, beside Zubenelgenubi in Libra on Dec 22, per Astronomy.com."
+        }
+      ]
+    },
+    "quiz": {
+      "q": "Today is the winter solstice, the shortest day of the year. Why have State College sunsets already been getting later for several days?",
+      "options": [
+        "Earth's tilt and elliptical orbit shift solar noon later each day around the solstice",
+        "Snow cover reflects extra light into the evening",
+        "Daylight saving time drifts slowly through December",
+        "The Moon's gravity slows Earth's spin in winter"
+      ],
+      "answer": 0,
+      "explain": "Around the December solstice solar noon moves later each day, so sunset keeps getting later even while sunrise also gets later and the day is shortest; Open-Meteo has today's sunrise at 7:32 AM and sunset at 4:47 PM."
+    },
+    "events": [
+      {
+        "type": "frost",
+        "chance": 79,
+        "title": "Frost likely at dawn",
+        "sub": "Clear skies, calm air and a low of 27°F from about 3 AM, per NWS, should coat lawns, roofs and windshields by sunrise at 7:32 AM. Some high cloud moving in around 4 to 5 AM could slow it slightly, but the cold will already be in place.",
+        "look": null,
+        "params": {
+          "lowF": 27,
+          "wind": 0,
+          "cloud": 14
+        },
+        "conds": [
+          {
+            "name": "Cold enough",
+            "val": "Low 27°F",
+            "score": 0.95,
+            "note": "Air at 27°F means exposed surfaces, which cool below the air on a clear night, will be well below freezing."
+          },
+          {
+            "name": "Clear sky",
+            "val": "14% cloud",
+            "score": 0.88,
+            "note": "7Timer has almost no cloud until after 1 AM; Open-Meteo brings high cloud in around 4 AM, after most of the cooling."
+          },
+          {
+            "name": "Light wind",
+            "val": "0 mph from midnight",
+            "score": 0.95,
+            "note": "NWS has the wind dying to calm overnight, so cold air settles on surfaces instead of being stirred away."
+          }
+        ],
+        "series": [
+          {
+            "label": "Temperature overnight",
+            "unit": "°F",
+            "max": 50,
+            "source": "NWS",
+            "points": [
+              {
+                "t": "7 PM",
+                "v": 35
+              },
+              {
+                "t": "9 PM",
+                "v": 33
+              },
+              {
+                "t": "11 PM",
+                "v": 30
+              },
+              {
+                "t": "1 AM",
+                "v": 28
+              },
+              {
+                "t": "3 AM",
+                "v": 27
+              },
+              {
+                "t": "5 AM",
+                "v": 27
+              },
+              {
+                "t": "7 AM",
+                "v": 27
+              }
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "name": "Overnight low",
+            "value": "27°F from 3 AM to 7 AM",
+            "source": "NWS hourly forecast",
+            "url": "https://api.weather.gov/gridpoints/CTP/69,57/forecast/hourly"
+          },
+          {
+            "name": "Wind at that time",
+            "value": "0 mph",
+            "source": "NWS hourly forecast",
+            "url": "https://api.weather.gov/gridpoints/CTP/69,57/forecast/hourly"
+          },
+          {
+            "name": "Dew point overnight",
+            "value": "23 to 24°F",
+            "source": "NWS hourly forecast",
+            "url": "https://api.weather.gov/gridpoints/CTP/69,57/forecast/hourly"
+          },
+          {
+            "name": "Sunrise",
+            "value": "7:32 AM",
+            "source": "Open-Meteo",
+            "url": "https://api.open-meteo.com/v1/forecast?latitude=40.79&longitude=-77.86&daily=sunrise,sunset&hourly=cloud_cover_low,cloud_cover_mid,cloud_cover_high&timezone=America%2FNew_York&forecast_days=2"
+          },
+          {
+            "name": "Mean cloud, 7 PM to 4 AM",
+            "value": "14% (3, 3, 12, 37)",
+            "source": "7Timer ASTRO",
+            "url": "https://www.7timer.info/bin/astro.php?lon=-77.86&lat=40.79&ac=0&unit=metric&output=json&tzshift=0"
+          }
+        ],
+        "facts": [
+          {
+            "cat": "Tonight",
+            "text": "NWS has the temperature falling from 35°F at 7 PM to 27°F by 3 AM and holding there until after sunrise, with dew points of 23 to 24°F, so surfaces should drop below their frost point hours before dawn."
+          },
+          {
+            "cat": "New research",
+            "text": "Iowa State and USDA researchers reported in January 2026 in Physiologia Plantarum that rhododendron leaves roll up only after ice has formed inside the plant, which began at about 25 to 28°F in the stems. That supports the old idea that curled rhododendron leaves are a natural thermometer, and tonight's 27°F low is right in that range."
+          },
+          {
+            "cat": "Observing tip",
+            "text": "Check car roofs and windshields that face open sky first: they lose heat straight to the clear sky. Cars under a tree or carport see a warmer canopy instead of space and often stay clear on the same morning."
+          },
+          {
+            "cat": "On this day",
+            "text": "On December 21, 1968, at 12:51 UTC, Apollo 8 lifted off with Frank Borman, Jim Lovell and William Anders, the first people to leave Earth orbit. They circled the Moon 10 times and on December 24 took the Earthrise photo."
+          }
+        ],
+        "research": [
+          {
+            "title": "Iowa State University researcher studies relationship between freezing and 'natural thermometer' of some plants",
+            "url": "https://www.cals.iastate.edu/news/2026/iowa-state-university-researcher-studies-relationship-between-freezing-and-natural",
+            "source": "Iowa State University",
+            "note": "January 2026; rhododendron leaves curl after ice forms at temperatures like tonight's low."
+          },
+          {
+            "title": "Apollo 8",
+            "url": "https://www.planetary.org/space-missions/apollo-8",
+            "source": "The Planetary Society",
+            "note": "Source for the on-this-day fact: launch time, crew, 10 lunar orbits and the Earthrise photo."
+          }
+        ]
+      },
+      {
+        "type": "fog",
+        "chance": 62,
+        "title": "Valley fog possible at sunrise",
+        "sub": "The gap between temperature and dew point narrows to 3°F from 3 to 5 AM under calm, clear skies, per NWS. That is close to fog, so the best chance is in low spots and along creeks around sunrise at 7:32 AM.",
+        "look": {
+          "bearing": 90,
+          "label": "Down into the valleys from a ridge at sunrise"
+        },
+        "params": {
+          "spreadF": 3,
+          "wind": 0,
+          "cloud": 14
+        },
+        "conds": [
+          {
+            "name": "Air near saturation",
+            "val": "3°F gap at 3 to 5 AM",
+            "score": 0.75,
+            "note": "Fog usually needs a gap of 0 to 2°F; valley floors run a little colder than the forecast point and may close it."
+          },
+          {
+            "name": "Light wind",
+            "val": "0 mph",
+            "score": 0.95,
+            "note": "Calm air lets the coldest, moistest air pool in the valleys without being mixed away."
+          },
+          {
+            "name": "Clear sky",
+            "val": "14% cloud",
+            "score": 0.88,
+            "note": "A clear sky lets the ground radiate its heat away, the engine of radiation fog."
+          }
+        ],
+        "series": [
+          {
+            "label": "Temperature minus dew point",
+            "unit": "°F",
+            "max": 20,
+            "source": "NWS",
+            "points": [
+              {
+                "t": "7 PM",
+                "v": 11
+              },
+              {
+                "t": "9 PM",
+                "v": 10
+              },
+              {
+                "t": "11 PM",
+                "v": 7
+              },
+              {
+                "t": "1 AM",
+                "v": 5
+              },
+              {
+                "t": "3 AM",
+                "v": 3
+              },
+              {
+                "t": "5 AM",
+                "v": 3
+              },
+              {
+                "t": "7 AM",
+                "v": 4
+              }
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "name": "Smallest temperature minus dew point",
+            "value": "3°F (27°F and 24°F, 3 to 5 AM)",
+            "source": "NWS hourly forecast",
+            "url": "https://api.weather.gov/gridpoints/CTP/69,57/forecast/hourly"
+          },
+          {
+            "name": "Wind at that time",
+            "value": "0 mph",
+            "source": "NWS hourly forecast",
+            "url": "https://api.weather.gov/gridpoints/CTP/69,57/forecast/hourly"
+          },
+          {
+            "name": "Mean cloud, 7 PM to 4 AM",
+            "value": "14% (3, 3, 12, 37)",
+            "source": "7Timer ASTRO",
+            "url": "https://www.7timer.info/bin/astro.php?lon=-77.86&lat=40.79&ac=0&unit=metric&output=json&tzshift=0"
+          }
+        ],
+        "facts": [
+          {
+            "cat": "Tonight",
+            "text": "NWS has the dew point creeping up from 23°F to 24°F after 3 AM while the air bottoms out at 27°F, so the gap stalls at 3°F. Any fog would form below freezing, so watch for it in the hollows rather than on the hills."
+          },
+          {
+            "cat": "New research",
+            "text": "A Zhejiang University team reported in Atmospheric Chemistry and Physics in October 2026 that a deep-learning model fed with satellite images and PM2.5 readings can tell clean fog from polluted fog-haze over eastern China, with 0.93 accuracy over land. In their model, cutting PM2.5 by 20% shrank the winter fog-haze area by about 43%."
+          },
+          {
+            "cat": "Did you know",
+            "text": "In that eastern China study, winter fog-haze covered about 21 times the area it did in summer, while clean land fog alone peaked only about 1.5 times higher in February than in July. Much of the winter murk was pollution riding on fog."
+          }
+        ],
+        "research": [
+          {
+            "title": "Classification and quantification of low-visibility events using deep learning over eastern China",
+            "url": "https://acp.copernicus.org/articles/26/15003/2026/",
+            "source": "Atmospheric Chemistry and Physics",
+            "note": "Published October 26, 2026; separating clean fog from polluted fog-haze in satellite images."
+          }
+        ]
+      },
+      {
+        "type": "stars",
+        "chance": 40,
+        "title": "Good night for stargazing, for bright targets",
+        "sub": "Skies stay clear until after 1 AM, but a 95%-lit Moon washes out faint stars. Aim for bright things: the Moon and the Pleiades high in the south-southwest at 11 PM, Saturn in the south at dusk, and Jupiter and Mars rising in the east later.",
+        "look": {
+          "bearing": 200,
+          "label": "South-southwest at 11 PM, for the Moon and the Pleiades"
+        },
+        "params": {
+          "cloud": 14,
+          "moon": 95,
+          "planets": [
+            "Saturn",
+            "Jupiter",
+            "Mars"
+          ],
+          "clarity": 4
+        },
+        "conds": [
+          {
+            "name": "Clear sky",
+            "val": "14% cloud",
+            "score": 0.88,
+            "note": "7Timer has 3% cloud from dusk to midnight and 12% at 1 AM; cloud builds after 4 AM."
+          },
+          {
+            "name": "Moonlight",
+            "val": "95% lit, up all evening",
+            "score": 0.57,
+            "note": "A nearly full Moon brightens the whole sky, leaving planets, bright stars and clusters."
+          },
+          {
+            "name": "Clear air",
+            "val": "Transparency 2-3 of 8",
+            "score": 0.8,
+            "note": "The air itself is fairly clean tonight, so bright targets will look crisp."
+          }
+        ],
+        "series": [
+          {
+            "label": "Cloud cover tonight",
+            "unit": "%",
+            "max": 100,
+            "source": "7Timer",
+            "points": [
+              {
+                "t": "4 PM",
+                "v": 3
+              },
+              {
+                "t": "7 PM",
+                "v": 3
+              },
+              {
+                "t": "10 PM",
+                "v": 3
+              },
+              {
+                "t": "1 AM",
+                "v": 12
+              },
+              {
+                "t": "4 AM",
+                "v": 37
+              },
+              {
+                "t": "7 AM",
+                "v": 62
+              }
+            ]
+          },
+          {
+            "label": "High cloud tonight",
+            "unit": "%",
+            "max": 100,
+            "source": "Open-Meteo",
+            "points": [
+              {
+                "t": "6 PM",
+                "v": 5
+              },
+              {
+                "t": "9 PM",
+                "v": 0
+              },
+              {
+                "t": "12 AM",
+                "v": 2
+              },
+              {
+                "t": "3 AM",
+                "v": 6
+              },
+              {
+                "t": "4 AM",
+                "v": 90
+              },
+              {
+                "t": "5 AM",
+                "v": 100
+              },
+              {
+                "t": "6 AM",
+                "v": 69
+              },
+              {
+                "t": "7 AM",
+                "v": 84
+              }
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "name": "Mean cloud, 7 PM to 4 AM",
+            "value": "14% (3, 3, 12, 37)",
+            "source": "7Timer ASTRO",
+            "url": "https://www.7timer.info/bin/astro.php?lon=-77.86&lat=40.79&ac=0&unit=metric&output=json&tzshift=0"
+          },
+          {
+            "name": "Transparency, 7 PM to 4 AM",
+            "value": "2 to 3 of 8 (1 is clearest)",
+            "source": "7Timer ASTRO",
+            "url": "https://www.7timer.info/bin/astro.php?lon=-77.86&lat=40.79&ac=0&unit=metric&output=json&tzshift=0"
+          },
+          {
+            "name": "Moon",
+            "value": "95% lit, waxing gibbous (computed from the synodic month)",
+            "source": "Astronomy.com gives 94% for Dec 21",
+            "url": "https://www.astronomy.com/the-sky-this-week/the-sky-this-week-from-december-18-to-25-2026/"
+          },
+          {
+            "name": "Moon and Uranus",
+            "value": "Moon 5° north of Uranus at 11 PM EST",
+            "source": "Astronomy.com",
+            "url": "https://www.astronomy.com/the-sky-this-week/the-sky-this-week-from-december-18-to-25-2026/"
+          },
+          {
+            "name": "High cloud, 4 to 5 AM",
+            "value": "90 to 100%",
+            "source": "Open-Meteo",
+            "url": "https://api.open-meteo.com/v1/forecast?latitude=40.79&longitude=-77.86&daily=sunrise,sunset&hourly=cloud_cover_low,cloud_cover_mid,cloud_cover_high&timezone=America%2FNew_York&forecast_days=2"
+          }
+        ],
+        "facts": [
+          {
+            "cat": "Tonight",
+            "text": "At 11 PM the Moon passes 5° north of Uranus, per Astronomy.com. The planet, at magnitude 5.6, sits just below the midpoint between the Pleiades and Epsilon Tauri; in tonight's moonlight you will need binoculars."
+          },
+          {
+            "cat": "New research",
+            "text": "ESA reported in February 2026 that Webb watched Uranus for 15 hours and mapped its upper atmosphere in 3D for the first time. It averaged about 426 K, cooler than earlier measurements, continuing a cooling trend seen since the early 1990s, and showed two auroral bands near its tilted magnetic poles."
+          },
+          {
+            "cat": "Observing tip",
+            "text": "On a bright moonlit night, choose targets that survive it: the Moon itself through binoculars, star clusters like the Pleiades, and planets. Astronomy.com suggests saving faint nebulae for a few days later, when the Moon rises later."
+          }
+        ],
+        "research": [
+          {
+            "title": "Webb maps Uranus's mysterious upper atmosphere",
+            "url": "https://www.esa.int/Science_Exploration/Space_Science/Webb/Webb_maps_Uranus_s_mysterious_upper_atmosphere",
+            "source": "ESA",
+            "note": "February 2026; the planet the Moon passes tonight."
+          },
+          {
+            "title": "The Sky This Week from December 18 to 25",
+            "url": "https://www.astronomy.com/the-sky-this-week/the-sky-this-week-from-december-18-to-25-2026/",
+            "source": "Astronomy.com",
+            "note": "Times for the Moon near Uranus, Venus before dawn and the Dec 24 Jupiter shadow transits."
+          }
+        ]
+      },
+      {
+        "type": "meteor",
+        "chance": 28,
+        "title": "Fair night for the Ursids",
+        "sub": "The Ursids peak tonight, about 5 to 10 an hour at best, and the sky stays clear until the early morning. The 95%-lit Moon will hide all but the brightest; face north-northeast after 1 AM, when the Little Dipper is well up.",
+        "look": {
+          "bearing": 23,
+          "label": "North-northeast after 1 AM, toward the Little Dipper"
+        },
+        "params": {
+          "shower": "Ursids",
+          "radiant": "Ursa Minor, near Kochab",
+          "speed": 33,
+          "zhr": 10,
+          "parent": "8P/Tuttle",
+          "cloud": 14,
+          "moon": 95
+        },
+        "conds": [
+          {
+            "name": "Shower strength",
+            "val": "Peak night, ZHR about 10",
+            "score": 0.55,
+            "note": "A minor shower even at its best; the AMS gives 5 to 10 an hour on the peak night."
+          },
+          {
+            "name": "Clear sky",
+            "val": "14% cloud",
+            "score": 0.88,
+            "note": "Clear until about 1 AM, with high cloud arriving around 4 AM."
+          },
+          {
+            "name": "Moonlight",
+            "val": "95% lit, up after midnight",
+            "score": 0.57,
+            "note": "EarthSky says the bright gibbous Moon will hide all but the brightest Ursids."
+          }
+        ],
+        "series": [
+          {
+            "label": "Cloud cover tonight",
+            "unit": "%",
+            "max": 100,
+            "source": "7Timer",
+            "points": [
+              {
+                "t": "4 PM",
+                "v": 3
+              },
+              {
+                "t": "7 PM",
+                "v": 3
+              },
+              {
+                "t": "10 PM",
+                "v": 3
+              },
+              {
+                "t": "1 AM",
+                "v": 12
+              },
+              {
+                "t": "4 AM",
+                "v": 37
+              },
+              {
+                "t": "7 AM",
+                "v": 62
+              }
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "name": "Ursids peak night",
+            "value": "Dec 21-22, 5 to 10 per hour",
+            "source": "American Meteor Society",
+            "url": "https://www.amsmeteors.org/calendar/"
+          },
+          {
+            "name": "Peak time",
+            "value": "Around 22:00 UTC Dec 22",
+            "source": "EarthSky",
+            "url": "https://earthsky.org/astronomy-essentials/ursid-meteor-shower-active-around-winter-solstice/"
+          },
+          {
+            "name": "Speed, ZHR, parent",
+            "value": "33 km/s, ZHR 10, 8P/Tuttle",
+            "source": "Wikipedia: Ursids",
+            "url": "https://en.wikipedia.org/wiki/Ursids"
+          },
+          {
+            "name": "Mean cloud, 7 PM to 4 AM",
+            "value": "14% (3, 3, 12, 37)",
+            "source": "7Timer ASTRO",
+            "url": "https://www.7timer.info/bin/astro.php?lon=-77.86&lat=40.79&ac=0&unit=metric&output=json&tzshift=0"
+          },
+          {
+            "name": "Moon",
+            "value": "95% lit, waxing gibbous (computed from the synodic month)",
+            "source": "Astronomy.com gives 94% for Dec 21",
+            "url": "https://www.astronomy.com/the-sky-this-week/the-sky-this-week-from-december-18-to-25-2026/"
+          }
+        ],
+        "facts": [
+          {
+            "cat": "Tonight",
+            "text": "The Ursid radiant near Kochab never sets from State College, so the shower runs all night. EarthSky notes a rural site may get a moon-free hour or so before dawn on December 22, though Open-Meteo brings in high cloud around then."
+          },
+          {
+            "cat": "New research",
+            "text": "Patrick Shober reported in The Astrophysical Journal in March 2026 a new meteor stream of 282 meteors, found in millions of camera records from Canada, Japan, California and Europe. Its orbit dips almost five times closer to the Sun than Earth's, and its parent seems to be an asteroid crumbling in the heat, not yet found."
+          },
+          {
+            "cat": "Observing tip",
+            "text": "Sit in the shadow of a house, tree or barn with the Moon behind you, as EarthSky suggests. Your eyes then adapt enough to catch the brighter, slower Ursids."
+          }
+        ],
+        "research": [
+          {
+            "title": "Scientists discover a mysterious asteroid breaking apart near the Sun",
+            "url": "https://sciencedaily.com/releases/2026/05/260513221812.htm",
+            "source": "ScienceDaily (The Conversation)",
+            "note": "A 2026 meteor stream found in all-sky camera data, pointing to a hidden crumbling asteroid."
+          },
+          {
+            "title": "Ursid meteor shower active around winter solstice",
+            "url": "https://earthsky.org/astronomy-essentials/ursid-meteor-shower-active-around-winter-solstice/",
+            "source": "EarthSky",
+            "note": "2026 peak timing, viewing advice and Moon notes."
+          }
+        ]
+      },
+      {
+        "type": "sunset",
+        "chance": 20,
+        "title": "Plain sunset at 4:47 PM",
+        "sub": "The solstice Sun sets at 4:47 PM in the southwest under a nearly empty sky: Open-Meteo has no low, mid or high cloud at 4 and 5 PM. Expect a clean yellow-orange glow but little colour, since there is no cloud to catch the light.",
+        "look": {
+          "bearing": 238,
+          "label": "Southwest at 4:47 PM"
+        },
+        "params": {
+          "highCloud": 0
+        },
+        "conds": [
+          {
+            "name": "Cloud at sunset",
+            "val": "About 3% (7Timer)",
+            "score": 0.3,
+            "note": "Open-Meteo agrees: 0% low, mid and high cloud at 5 PM, so there is nothing for the sunset to light up."
+          },
+          {
+            "name": "Dry at sunset",
+            "val": "0% rain chance",
+            "score": 0.95,
+            "note": "NWS has sunny skies and no precipitation through the evening."
+          },
+          {
+            "name": "Forecast confidence",
+            "val": "Rough guide",
+            "score": 0.7,
+            "note": "This rating uses total cloud only and is a rough guide."
+          }
+        ],
+        "series": [
+          {
+            "label": "High cloud near sunset",
+            "unit": "%",
+            "max": 100,
+            "source": "Open-Meteo",
+            "points": [
+              {
+                "t": "3 PM",
+                "v": 0
+              },
+              {
+                "t": "4 PM",
+                "v": 0
+              },
+              {
+                "t": "5 PM",
+                "v": 0
+              },
+              {
+                "t": "6 PM",
+                "v": 5
+              }
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "name": "Sunset",
+            "value": "4:47 PM (also 4:47 PM Tuesday)",
+            "source": "Open-Meteo",
+            "url": "https://api.open-meteo.com/v1/forecast?latitude=40.79&longitude=-77.86&daily=sunrise,sunset&hourly=cloud_cover_low,cloud_cover_mid,cloud_cover_high&timezone=America%2FNew_York&forecast_days=2"
+          },
+          {
+            "name": "Cloud at 5 PM: low, mid, high",
+            "value": "0%, 0%, 0%",
+            "source": "Open-Meteo",
+            "url": "https://api.open-meteo.com/v1/forecast?latitude=40.79&longitude=-77.86&daily=sunrise,sunset&hourly=cloud_cover_low,cloud_cover_mid,cloud_cover_high&timezone=America%2FNew_York&forecast_days=2"
+          },
+          {
+            "name": "Total cloud, 4 PM block",
+            "value": "About 3% (category 1)",
+            "source": "7Timer ASTRO",
+            "url": "https://www.7timer.info/bin/astro.php?lon=-77.86&lat=40.79&ac=0&unit=metric&output=json&tzshift=0"
+          },
+          {
+            "name": "Rain chance, 5 PM",
+            "value": "0%, sunny",
+            "source": "NWS hourly forecast",
+            "url": "https://api.weather.gov/gridpoints/CTP/69,57/forecast/hourly"
+          },
+          {
+            "name": "Solstice",
+            "value": "3:50 PM EST",
+            "source": "Astronomy.com",
+            "url": "https://www.astronomy.com/the-sky-this-week/the-sky-this-week-from-december-18-to-25-2026/"
+          }
+        ],
+        "facts": [
+          {
+            "cat": "Tonight",
+            "text": "The solstice falls at 3:50 PM EST, per Astronomy.com, less than an hour before tonight's 4:47 PM sunset, so this is the shortest day of the year, from a 7:32 AM sunrise."
+          },
+          {
+            "cat": "New research",
+            "text": "Smoke is one of the main things that tints hazy sunsets. A Pacific Northwest National Laboratory study in npj Clean Air (September 2026) found that about 8.7 days' worth of sunlight turns pine wood smoke particles glassy, at least 100,000 times more viscous, which changes how long they survive aloft."
+          },
+          {
+            "cat": "How it works",
+            "text": "A cloudless sunset is plain because colour needs a screen: the reddened light low on the horizon only shows up strongly when it falls on clouds or a haze layer overhead. With an empty sky, you see the glow near the Sun and little else."
+          }
+        ],
+        "research": [
+          {
+            "title": "Sunlight can turn smoldering pine wood smoke into a glass",
+            "url": "https://www.pnnl.gov/publications/sunlight-can-turn-smoldering-pine-wood-smoke-glass",
+            "source": "PNNL / npj Clean Air",
+            "note": "September 2026; how aged smoke particles, a common sunset tint, change in sunlight."
+          }
+        ]
+      },
+      {
+        "type": "aurora",
+        "chance": 2,
+        "title": "Aurora very unlikely",
+        "sub": "A CME from December 17 lifts NOAA's forecast to Kp 4.67 between 4 and 7 PM, then it eases to about 3 to 3.67 overnight. State College needs around Kp 7, so even with clear skies the northern horizon should stay dark.",
+        "look": {
+          "bearing": 0,
+          "label": "North after dark"
+        },
+        "params": {
+          "kp": 4.67,
+          "cloud": 14,
+          "moon": 95
+        },
+        "conds": [
+          {
+            "name": "Storm strength",
+            "val": "Max Kp 4.67",
+            "score": 0.03,
+            "note": "Just under G1; far below the Kp 7 or more needed at 41°N."
+          },
+          {
+            "name": "Clear sky",
+            "val": "14% cloud",
+            "score": 0.88,
+            "note": "Clear skies would show any aurora, but there is little to show."
+          },
+          {
+            "name": "Moonlight",
+            "val": "95% lit",
+            "score": 0.81,
+            "note": "A bright Moon would wash out a faint glow low in the north."
+          }
+        ],
+        "series": [
+          {
+            "label": "Kp forecast, 3-hour blocks",
+            "unit": "Kp",
+            "max": 9,
+            "threshold": 7,
+            "thresholdLabel": "needed at 41N",
+            "source": "NOAA SWPC",
+            "points": [
+              {
+                "t": "4 PM",
+                "v": 4.67
+              },
+              {
+                "t": "7 PM",
+                "v": 3.33
+              },
+              {
+                "t": "10 PM",
+                "v": 3.67
+              },
+              {
+                "t": "1 AM",
+                "v": 3.33
+              },
+              {
+                "t": "4 AM",
+                "v": 3.0
+              },
+              {
+                "t": "7 AM",
+                "v": 3.0
+              }
+            ]
+          },
+          {
+            "label": "Cloud cover tonight",
+            "unit": "%",
+            "max": 100,
+            "source": "7Timer",
+            "points": [
+              {
+                "t": "4 PM",
+                "v": 3
+              },
+              {
+                "t": "7 PM",
+                "v": 3
+              },
+              {
+                "t": "10 PM",
+                "v": 3
+              },
+              {
+                "t": "1 AM",
+                "v": 12
+              },
+              {
+                "t": "4 AM",
+                "v": 37
+              },
+              {
+                "t": "7 AM",
+                "v": 62
+              }
+            ]
+          }
+        ],
+        "readings": [
+          {
+            "name": "Max Kp, dark hours",
+            "value": "4.67 (4 to 7 PM)",
+            "source": "NOAA SWPC Kp forecast",
+            "url": "https://services.swpc.noaa.gov/products/noaa-planetary-k-index-forecast.json"
+          },
+          {
+            "name": "3-day outlook",
+            "value": "G1 possible Dec 21 from the Dec 17 CME; no G2 watch",
+            "source": "NOAA SWPC",
+            "url": "https://services.swpc.noaa.gov/text/3-day-forecast.txt"
+          },
+          {
+            "name": "Mean cloud, 7 PM to 4 AM",
+            "value": "14% (3, 3, 12, 37)",
+            "source": "7Timer ASTRO",
+            "url": "https://www.7timer.info/bin/astro.php?lon=-77.86&lat=40.79&ac=0&unit=metric&output=json&tzshift=0"
+          }
+        ],
+        "facts": [
+          {
+            "cat": "Tonight",
+            "text": "NOAA's 3-day forecast expected the December 17 CME to arrive around December 21, with minor (G1) storming most likely between 7 PM and 1 AM last night; the overnight Kp tonight stays between 3 and 3.67."
+          },
+          {
+            "cat": "New research",
+            "text": "University of Hong Kong and UCLA researchers reported in Nature Communications in August 2026, using about a decade of satellite data, that Alfvén waves carry energy in from the outer magnetosphere and set up a sharp voltage drop near the poles, accelerating the particles that make auroras by a factor of hundreds."
+          },
+          {
+            "cat": "How it works",
+            "text": "Kp runs from 0 to 9 and is set every three hours from magnetometers around the world. Each step up pushes the auroral oval farther from the poles, which is why mid-latitude sightings need high values."
+          }
+        ],
+        "research": [
+          {
+            "title": "Tracking the energy source behind the northern lights",
+            "url": "https://www.lsr.hku.hk/?p=5575",
+            "source": "University of Hong Kong",
+            "note": "August 2026 Nature Communications study on what accelerates auroral particles."
+          }
+        ]
+      }
+    ],
+    "upcoming": [
+      {
+        "date": "Dec 23",
+        "name": "Cold Supermoon",
+        "note": "Full at 8:28 PM EST, the second of four supermoons from November to February, per Astronomy.com; Sky at Night suggests watching it rise in the east 20 to 30 minutes after sunset."
+      },
+      {
+        "date": "Dec 24",
+        "name": "Double shadow transit on Jupiter",
+        "note": "From 12:12 AM EST Ganymede's shadow and from 1:43 AM Io's shadow cross Jupiter, per Astronomy.com; a small telescope shows them."
+      },
+      {
+        "date": "Dec 26",
+        "name": "Bright space station pass",
+        "note": "A morning pass reaching 43° in the north-northeast at 6:56 AM, per Heavens-Above, with a higher one at 71° on Dec 28."
+      },
+      {
+        "date": "Dec 27",
+        "name": "Moon with Mars and Jupiter",
+        "note": "The Moon rejoins the Mars, Jupiter and Regulus group, per Sky at Night."
+      },
+      {
+        "date": "Jan 3-4",
+        "name": "Quadrantids peak",
+        "note": "The AMS predicts a peak near 3:30 UT on January 4, which is 10:30 PM EST on January 3."
+      }
+    ],
+    "sourceFailures": [
+      "IMO meteor calendar"
+    ],
+    "ideas": [
+      {
+        "title": "Jupiter moon shadow transits (like the Dec 24 double transit) as dated sky items",
+        "kind": "feature"
+      }
+    ]
+  },
+  {
     "date": "2026-12-20",
     "checkedLabel": "Sun Dec 20, 5:55 AM ET",
     "place": "State College, PA",
@@ -49772,890 +50683,6 @@
       {
         "title": "Compute Moon-planet separations with Astronomy Engine in the morning report",
         "kind": "feature"
-      }
-    ]
-  },
-  {
-    "date": "2026-10-22",
-    "checkedLabel": "Thu Oct 22, 6:00 AM ET",
-    "place": "State College, PA",
-    "placeId": "state-college-pa",
-    "lat": 40.79,
-    "lon": -77.86,
-    "summary": "Another calm, nearly cloudless night: an 89% lit Moon sets around 3:20 AM, the air reaches its dew point by midnight, and valley fog is likely at Friday's 7:31 AM sunrise.",
-    "featured": "fog",
-    "pick": "Look east about 30 degrees up at 8 PM for Saturn, then step out before Friday's 7:31 AM sunrise and look down from any ridge or hilltop for fog filling the valleys.",
-    "next": {
-      "name": "Moon near Saturn",
-      "date": "2026-10-23"
-    },
-    "sky": {
-      "moon": {
-        "phase": "Waxing gibbous",
-        "lit": 89,
-        "note": "Rises in the afternoon, is up all evening and sets around 3:20 AM, leaving the last couple of hours before dawn dark."
-      },
-      "items": [
-        {
-          "name": "Saturn",
-          "when": "All night",
-          "where": "About 30 degrees up in the east at 8 PM, highest around midnight",
-          "note": "Its moons Titan, Dione, Tethys, Rhea and Iapetus are all within telescope reach tonight; Iapetus sits just south of the planet"
-        },
-        {
-          "name": "Jupiter",
-          "when": "Before dawn",
-          "where": "East",
-          "note": "The brightest point in the morning sky, with Regulus below it"
-        },
-        {
-          "name": "Mars",
-          "when": "Before dawn",
-          "where": "East, above Jupiter",
-          "note": "Drawing closer to Jupiter; it passes 1.2 degrees north of it on November 15"
-        }
-      ]
-    },
-    "quiz": {
-      "q": "Webb and Hubble both picked up the edges of a giant jet stream around Saturn's north pole, first seen by Voyager in 1981. What shape is it?",
-      "options": [
-        "A hexagon",
-        "A perfect circle",
-        "A triangle",
-        "A figure eight"
-      ],
-      "answer": 0,
-      "explain": "Saturn's north polar jet stream runs in a six-sided pattern, and its edges are faintly visible in the March 2026 Webb and Hubble images."
-    },
-    "events": [
-      {
-        "type": "fog",
-        "chance": 86,
-        "title": "Valley fog likely at sunrise",
-        "sub": "The NWS has the temperature meeting the dew point at 44°F by midnight and staying saturated as it cools to 37°F by dawn, with only a 2 to 3 mph breeze. Look down into the valleys from higher ground before Friday's 7:31 AM sunrise.",
-        "look": {
-          "bearing": 90,
-          "label": "Down into the valleys from a ridge at sunrise"
-        },
-        "params": {
-          "spreadF": 0,
-          "wind": 3,
-          "cloud": 5
-        },
-        "conds": [
-          {
-            "name": "Air near saturation",
-            "val": "Dew point reached by midnight",
-            "score": 0.95,
-            "note": "Temperature equals dew point from midnight to 6 AM, so any more cooling squeezes water out of the air as droplets."
-          },
-          {
-            "name": "Light wind",
-            "val": "3 mph at midnight",
-            "score": 0.95,
-            "note": "A gentle north breeze that drops to 2 mph after 1 AM, too weak to mix the damp ground layer away."
-          },
-          {
-            "name": "Clear sky",
-            "val": "About 5% cloud",
-            "score": 0.95,
-            "note": "7Timer keeps cloud at its lowest level until 2 AM; Open-Meteo's low-cloud spike to 50% at 2 AM is most likely the fog layer itself forming."
-          }
-        ],
-        "series": [
-          {
-            "label": "Temperature minus dew point overnight",
-            "unit": "°F",
-            "max": 10,
-            "source": "National Weather Service",
-            "points": [
-              {
-                "t": "10 PM",
-                "v": 3
-              },
-              {
-                "t": "11 PM",
-                "v": 2
-              },
-              {
-                "t": "12 AM",
-                "v": 0
-              },
-              {
-                "t": "2 AM",
-                "v": 0
-              },
-              {
-                "t": "4 AM",
-                "v": 0
-              },
-              {
-                "t": "6 AM",
-                "v": 0
-              },
-              {
-                "t": "7 AM",
-                "v": 1
-              },
-              {
-                "t": "8 AM",
-                "v": 3
-              }
-            ]
-          },
-          {
-            "label": "Low cloud overnight",
-            "unit": "%",
-            "max": 100,
-            "source": "Open-Meteo",
-            "points": [
-              {
-                "t": "11 PM",
-                "v": 2
-              },
-              {
-                "t": "12 AM",
-                "v": 5
-              },
-              {
-                "t": "1 AM",
-                "v": 7
-              },
-              {
-                "t": "2 AM",
-                "v": 50
-              },
-              {
-                "t": "3 AM",
-                "v": 18
-              },
-              {
-                "t": "4 AM",
-                "v": 9
-              },
-              {
-                "t": "5 AM",
-                "v": 4
-              },
-              {
-                "t": "6 AM",
-                "v": 3
-              },
-              {
-                "t": "7 AM",
-                "v": 4
-              }
-            ]
-          }
-        ],
-        "readings": [
-          {
-            "name": "Temperature and dew point at midnight",
-            "value": "44°F and 44°F, wind 3 mph N",
-            "source": "National Weather Service hourly forecast",
-            "url": "https://api.weather.gov/gridpoints/CTP/69,57/forecast/hourly"
-          },
-          {
-            "name": "Temperature and dew point at 6 AM",
-            "value": "37°F and 37°F, wind 2 mph NE, patchy frost",
-            "source": "National Weather Service hourly forecast",
-            "url": "https://api.weather.gov/gridpoints/CTP/69,57/forecast/hourly"
-          },
-          {
-            "name": "Sunrise Friday",
-            "value": "7:31 AM",
-            "source": "Open-Meteo (CC BY 4.0)",
-            "url": "https://api.open-meteo.com/v1/forecast?latitude=40.79&longitude=-77.86&daily=sunrise,sunset&hourly=cloud_cover_low,cloud_cover_mid,cloud_cover_high&timezone=America%2FNew_York&forecast_days=2"
-          },
-          {
-            "name": "Low cloud at 2 AM",
-            "value": "50%, back to 4% by 5 AM",
-            "source": "Open-Meteo (CC BY 4.0)",
-            "url": "https://api.open-meteo.com/v1/forecast?latitude=40.79&longitude=-77.86&daily=sunrise,sunset&hourly=cloud_cover_low,cloud_cover_mid,cloud_cover_high&timezone=America%2FNew_York&forecast_days=2"
-          },
-          {
-            "name": "Cloud cover after dark",
-            "value": "Level 1 of 9 (about 3%) at 8 PM, 11 PM and 2 AM, level 2 (about 12%) at 5 AM; transparency 2 of 8 in the evening, worsening to 7 by 5 AM",
-            "source": "7Timer ASTRO",
-            "url": "https://www.7timer.info/bin/astro.php?lon=-77.86&lat=40.79&ac=0&unit=metric&output=json&tzshift=0"
-          }
-        ],
-        "facts": [
-          {
-            "cat": "Tonight",
-            "text": "Tonight saturates earlier than last night: the air hits its dew point around midnight rather than 2 AM, but the low only reaches 37°F instead of 31°F. That means more hours of fog building and less chance of it freezing onto surfaces."
-          },
-          {
-            "cat": "New research",
-            "text": "A July 2026 large-eddy simulation of Po Valley radiation fog by Hao Ding and colleagues found that night-time longwave cooling starts the fog and surface warming ends it, and that more aerosol particles mean more, smaller droplets that settle more slowly, stretching a fog's life by up to 54 minutes."
-          },
-          {
-            "cat": "How it works",
-            "text": "In the same study, assuming too broad a range of droplet sizes overestimated large droplets, raising how fast the fog rained out by up to 104% and cutting its water content by up to 78%. Fog forecasts are very sensitive to how many small droplets they assume."
-          },
-          {
-            "cat": "On this day",
-            "text": "On October 22, 1975, the Soviet lander Venera 9 touched down on Venus and sent back the first pictures from the surface of another planet: black-and-white views of 30 to 40 cm rocks under a 485°C, 90-atmosphere sky. It worked for 53 minutes after landing."
-          }
-        ],
-        "research": [
-          {
-            "title": "The importance of aerosol and droplet microphysics for the properties and life cycle of radiation fog in the Po Valley",
-            "url": "https://acp.copernicus.org/articles/26/9721/2026/",
-            "source": "Atmospheric Chemistry and Physics (July 2026)",
-            "note": "How cooling, warming and aerosol particles control when radiation fog like tonight's forms and lifts."
-          },
-          {
-            "title": "Venera 9",
-            "url": "https://en.wikipedia.org/wiki/Venera_9",
-            "source": "Wikipedia",
-            "note": "Source for today's On this day fact."
-          }
-        ]
-      },
-      {
-        "type": "stars",
-        "chance": 46,
-        "title": "Good night for stargazing",
-        "sub": "Clear and calm, but an 89% lit Moon brightens the sky until it sets around 3:20 AM. Saturn is the best target, about 30 degrees up in the east at 8 PM; a small telescope shows its rings and up to five moons.",
-        "look": {
-          "bearing": 110,
-          "label": "East after dark, for Saturn"
-        },
-        "params": {
-          "cloud": 5,
-          "moon": 89,
-          "planets": [
-            "Saturn",
-            "Jupiter",
-            "Mars"
-          ],
-          "clarity": 4
-        },
-        "conds": [
-          {
-            "name": "Clear sky",
-            "val": "About 5% cloud",
-            "score": 0.95,
-            "note": "Cloud stays at 7Timer's lowest level until 2 AM and only edges up to about 12% by 5 AM."
-          },
-          {
-            "name": "Moonlight",
-            "val": "89% lit until about 3:20 AM",
-            "score": 0.6,
-            "note": "The nearly full Moon washes out the Milky Way and fainter stars for most of the night; planets and bright stars are unaffected."
-          },
-          {
-            "name": "Clear air",
-            "val": "Transparency 2 to 4 of 8",
-            "score": 0.8,
-            "note": "Very clear in the evening, but 7Timer has the air turning hazier toward dawn, reaching 7 of 8 by 5 AM."
-          }
-        ],
-        "series": [
-          {
-            "label": "Cloud cover tonight",
-            "unit": "%",
-            "max": 100,
-            "source": "7Timer",
-            "points": [
-              {
-                "t": "5 PM",
-                "v": 3
-              },
-              {
-                "t": "8 PM",
-                "v": 3
-              },
-              {
-                "t": "11 PM",
-                "v": 3
-              },
-              {
-                "t": "2 AM",
-                "v": 3
-              },
-              {
-                "t": "5 AM",
-                "v": 12
-              },
-              {
-                "t": "8 AM",
-                "v": 12
-              }
-            ]
-          },
-          {
-            "label": "Transparency (1 clearest, 8 haziest)",
-            "unit": "",
-            "max": 8,
-            "source": "7Timer",
-            "points": [
-              {
-                "t": "5 PM",
-                "v": 2
-              },
-              {
-                "t": "8 PM",
-                "v": 2
-              },
-              {
-                "t": "11 PM",
-                "v": 3
-              },
-              {
-                "t": "2 AM",
-                "v": 4
-              },
-              {
-                "t": "5 AM",
-                "v": 7
-              },
-              {
-                "t": "8 AM",
-                "v": 6
-              }
-            ]
-          }
-        ],
-        "readings": [
-          {
-            "name": "Cloud cover after dark",
-            "value": "Level 1 of 9 (about 3%) at 8 PM, 11 PM and 2 AM, level 2 (about 12%) at 5 AM; transparency 2 of 8 in the evening, worsening to 7 by 5 AM",
-            "source": "7Timer ASTRO",
-            "url": "https://www.7timer.info/bin/astro.php?lon=-77.86&lat=40.79&ac=0&unit=metric&output=json&tzshift=0"
-          },
-          {
-            "name": "Moon",
-            "value": "Waxing gibbous, 89% lit at 10 PM; rises 4:18 PM, sets 3:20 AM (times for 40°N)",
-            "source": "Astronomy.com",
-            "url": "https://www.astronomy.com/observing/the-sky-today-thursday-october-22-2026/"
-          },
-          {
-            "name": "Saturn",
-            "value": "About 30° up in the east by 8 PM; Titan mid-8th magnitude 1.6′ east, Iapetus 11th magnitude 1.7′ south-southeast",
-            "source": "Astronomy.com",
-            "url": "https://www.astronomy.com/observing/the-sky-today-thursday-october-22-2026/"
-          },
-          {
-            "name": "Morning planets",
-            "value": "Jupiter in the east before sunrise with Mars above it and Regulus below",
-            "source": "EarthSky",
-            "url": "https://earthsky.org/astronomy-essentials/visible-planets-tonight-mars-jupiter-venus-saturn/"
-          }
-        ],
-        "facts": [
-          {
-            "cat": "Tonight",
-            "text": "Saturn's moon Iapetus is just past superior conjunction, sitting about 1.7 arcminutes south-southeast of the planet at 11th magnitude. Iapetus has one bright and one dark hemisphere, so its brightness swings as it circles Saturn."
-          },
-          {
-            "cat": "New research",
-            "text": "Webb and Hubble images of Saturn released in March 2026 show a long-lived meandering jet called the ribbon wave, a leftover spot from the Great Springtime Storm of 2011 to 2012, and poles glowing grey-green near 4.3 microns, possibly from high aerosols or aurora."
-          },
-          {
-            "cat": "Did you know",
-            "text": "Saturn's rings look extremely bright to Webb because they are made of highly reflective water ice, while the planet itself looks dark at the infrared wavelengths where methane in its atmosphere absorbs sunlight."
-          }
-        ],
-        "research": [
-          {
-            "title": "Webb and Hubble capture new views of Saturn",
-            "url": "https://esawebb.org/news/weic2606/",
-            "source": "ESA/Webb (March 2026)",
-            "note": "New detail on the planet that is tonight's best telescope target."
-          }
-        ]
-      },
-      {
-        "type": "meteor",
-        "chance": 24,
-        "title": "Fair night for late Orionids",
-        "sub": "The night after the Orionid peak, so rates are lower than last night. Watch from about 3:20 AM, when the Moon sets, until dawn twilight near 6 AM, facing southeast toward Orion; the bright Moon before then is the main limit.",
-        "look": {
-          "bearing": 135,
-          "label": "Southeast toward Orion before dawn"
-        },
-        "params": {
-          "shower": "Orionids",
-          "radiant": "North of Betelgeuse in Orion",
-          "speed": 66,
-          "zhr": 20,
-          "parent": "Comet 1P/Halley",
-          "cloud": 5,
-          "moon": 89
-        },
-        "conds": [
-          {
-            "name": "Shower strength",
-            "val": "One night after the peak, peak rate about 20 an hour",
-            "score": 0.42,
-            "note": "The Orionids decline slowly, but tonight is past the October 21-22 maximum, and 20 an hour is an ideal-sky figure."
-          },
-          {
-            "name": "Moonlight",
-            "val": "89% lit until about 3:20 AM",
-            "score": 0.6,
-            "note": "Only about two and a half dark hours remain between moonset and morning twilight."
-          },
-          {
-            "name": "Clear sky",
-            "val": "About 5% cloud",
-            "score": 0.95,
-            "note": "Clear through the pre-dawn window, though the air turns hazier by 5 AM."
-          }
-        ],
-        "series": [
-          {
-            "label": "Cloud cover tonight",
-            "unit": "%",
-            "max": 100,
-            "source": "7Timer",
-            "points": [
-              {
-                "t": "5 PM",
-                "v": 3
-              },
-              {
-                "t": "8 PM",
-                "v": 3
-              },
-              {
-                "t": "11 PM",
-                "v": 3
-              },
-              {
-                "t": "2 AM",
-                "v": 3
-              },
-              {
-                "t": "5 AM",
-                "v": 12
-              },
-              {
-                "t": "8 AM",
-                "v": 12
-              }
-            ]
-          }
-        ],
-        "readings": [
-          {
-            "name": "Orionid peak",
-            "value": "Night of October 21-22",
-            "source": "American Meteor Society",
-            "url": "https://www.amsmeteors.org/calendar/"
-          },
-          {
-            "name": "Rate, speed and parent",
-            "value": "About 20 an hour at best, 66 km/s, from Comet 1P/Halley",
-            "source": "Star Walk",
-            "url": "https://starwalk.space/en/news/orionid-meteor-shower-how-and-when-to-see"
-          },
-          {
-            "name": "Moon",
-            "value": "Waxing gibbous, 89% lit at 10 PM; rises 4:18 PM, sets 3:20 AM (times for 40°N)",
-            "source": "Astronomy.com",
-            "url": "https://www.astronomy.com/observing/the-sky-today-thursday-october-22-2026/"
-          },
-          {
-            "name": "Cloud cover after dark",
-            "value": "Level 1 of 9 (about 3%) at 8 PM, 11 PM and 2 AM, level 2 (about 12%) at 5 AM; transparency 2 of 8 in the evening, worsening to 7 by 5 AM",
-            "source": "7Timer ASTRO",
-            "url": "https://www.7timer.info/bin/astro.php?lon=-77.86&lat=40.79&ac=0&unit=metric&output=json&tzshift=0"
-          }
-        ],
-        "facts": [
-          {
-            "cat": "Tonight",
-            "text": "At 66 km/s the Orionids are among the fastest meteors, so the ones you catch after moonset tend to be quick, bright streaks, some leaving short-lived glowing trains."
-          },
-          {
-            "cat": "New research",
-            "text": "Radar, infrasound and weather-radar data for the May 30, 2026 superbolide over Cape Cod Bay, analysed by Juha Vierinen and colleagues, point to a dense, possibly iron-rich rock of about 0.5 kilotons of energy whose plasma wake was tracked down to about 30 km."
-          },
-          {
-            "cat": "Observing tip",
-            "text": "Orionids can appear anywhere in the sky; to tell one from a random meteor, trace its path backward. If it points back to the area just north of Betelgeuse, it came from Halley's debris."
-          }
-        ],
-        "research": [
-          {
-            "title": "Radar and infrasound observations of the 2026 May 30 Cape Cod Bay superbolide",
-            "url": "https://www.emeteornews.net/2026/10/20/news-from-the-meteor-library-radar-and-infrasound-observations-of-the-2026-may-30-cape-cod-bay-superbolide/",
-            "source": "eMeteorNews (October 2026)",
-            "note": "A large fireball over New England this year, traced with radar and infrasound."
-          }
-        ]
-      },
-      {
-        "type": "sunset",
-        "chance": 20,
-        "title": "Plain sunset",
-        "sub": "Sunset is at 6:20 PM with no low, mid or high cloud forecast, so there is nothing overhead to catch the colour. Expect a clean orange band low in the west-southwest fading upward to blue.",
-        "look": {
-          "bearing": 250,
-          "label": "West-southwest at sunset"
-        },
-        "params": {
-          "highCloud": 0
-        },
-        "conds": [
-          {
-            "name": "Cloud at sunset",
-            "val": "0% low, mid and high",
-            "score": 0.3,
-            "note": "Vivid sunsets need some high or mid cloud to light up; a blank sky gives only a horizon glow."
-          },
-          {
-            "name": "Dry at sunset",
-            "val": "No precipitation, 0% chance",
-            "score": 0.95,
-            "note": "The NWS keeps the evening dry and clear."
-          },
-          {
-            "name": "Forecast confidence",
-            "val": "Rough guide",
-            "score": 0.7,
-            "note": "This score uses cloud amount only, not haze or cloud height, so treat it as a rough guide."
-          }
-        ],
-        "series": [
-          {
-            "label": "High cloud around sunset",
-            "unit": "%",
-            "max": 100,
-            "source": "Open-Meteo",
-            "points": [
-              {
-                "t": "4 PM",
-                "v": 0
-              },
-              {
-                "t": "5 PM",
-                "v": 0
-              },
-              {
-                "t": "6 PM",
-                "v": 0
-              },
-              {
-                "t": "7 PM",
-                "v": 0
-              },
-              {
-                "t": "8 PM",
-                "v": 0
-              }
-            ]
-          }
-        ],
-        "readings": [
-          {
-            "name": "Sunset",
-            "value": "6:20 PM",
-            "source": "Open-Meteo (CC BY 4.0)",
-            "url": "https://api.open-meteo.com/v1/forecast?latitude=40.79&longitude=-77.86&daily=sunrise,sunset&hourly=cloud_cover_low,cloud_cover_mid,cloud_cover_high&timezone=America%2FNew_York&forecast_days=2"
-          },
-          {
-            "name": "Cloud at 6 PM",
-            "value": "Low 0%, mid 0%, high 0%",
-            "source": "Open-Meteo (CC BY 4.0)",
-            "url": "https://api.open-meteo.com/v1/forecast?latitude=40.79&longitude=-77.86&daily=sunrise,sunset&hourly=cloud_cover_low,cloud_cover_mid,cloud_cover_high&timezone=America%2FNew_York&forecast_days=2"
-          },
-          {
-            "name": "Evening weather",
-            "value": "Clear, 61°F at 6 PM, 0% chance of rain",
-            "source": "National Weather Service hourly forecast",
-            "url": "https://api.weather.gov/gridpoints/CTP/69,57/forecast/hourly"
-          }
-        ],
-        "facts": [
-          {
-            "cat": "Tonight",
-            "text": "With the Moon 89% lit and rising around 4:18 PM, it will already be well up in the east at sunset, so turn around after the Sun goes down to see it in the pinkish band of light above the Earth's shadow."
-          },
-          {
-            "cat": "New research",
-            "text": "An ApJL paper accepted in August 2026 by Miroslav Kocifaj and colleagues calculated that proposed Reflect Orbital mirrors would make the sky inside a beam look like dusk shortly after sunset, too bright for even the brightest stars, with light pollution reaching about 30 km from each lit patch."
-          },
-          {
-            "cat": "How it works",
-            "text": "At sunset, sunlight crosses many times more air than at noon, so blue light is scattered out along the way and the light that reaches you is mostly orange and red. Clouds at the right height act as a screen that catches that light after the Sun is gone."
-          }
-        ],
-        "research": [
-          {
-            "title": "Atmospheric Light Pollution by Proposed Reflect Orbital Space Mirrors",
-            "url": "https://arxiv.org/abs/2608.06433",
-            "source": "arXiv / ApJL (August 2026)",
-            "note": "Models how reflected sunlight from orbit would recreate a twilight sky at night."
-          }
-        ]
-      },
-      {
-        "type": "frost",
-        "chance": 14,
-        "title": "Frost very unlikely by dawn",
-        "sub": "The NWS low is 37°F at 6 to 8 AM, several degrees warmer than last night, though calm, clear air could still leave patchy frost on car roofs and lawns in the coldest hollows before the 7:31 AM sunrise.",
-        "look": null,
-        "params": {
-          "lowF": 37,
-          "wind": 2,
-          "cloud": 5
-        },
-        "conds": [
-          {
-            "name": "Cold enough",
-            "val": "Low 37°F at 6 AM",
-            "score": 0.15,
-            "note": "Five degrees above freezing at thermometer height, so frost needs surfaces to cool well below the air around them."
-          },
-          {
-            "name": "Clear sky",
-            "val": "About 5% cloud",
-            "score": 0.95,
-            "note": "A nearly cloudless sky lets grass and roofs radiate heat away, which is why the NWS still mentions patchy frost."
-          },
-          {
-            "name": "Light wind",
-            "val": "2 mph",
-            "score": 0.95,
-            "note": "Calm air lets the coldest layer settle right at the ground."
-          }
-        ],
-        "series": [
-          {
-            "label": "Temperature overnight",
-            "unit": "°F",
-            "max": 60,
-            "source": "National Weather Service",
-            "points": [
-              {
-                "t": "9 PM",
-                "v": 49
-              },
-              {
-                "t": "11 PM",
-                "v": 46
-              },
-              {
-                "t": "1 AM",
-                "v": 43
-              },
-              {
-                "t": "3 AM",
-                "v": 40
-              },
-              {
-                "t": "5 AM",
-                "v": 38
-              },
-              {
-                "t": "7 AM",
-                "v": 37
-              }
-            ]
-          }
-        ],
-        "readings": [
-          {
-            "name": "Overnight low",
-            "value": "37°F at 6 to 8 AM, wind 2 mph NE",
-            "source": "National Weather Service hourly forecast",
-            "url": "https://api.weather.gov/gridpoints/CTP/69,57/forecast/hourly"
-          },
-          {
-            "name": "NWS wording",
-            "value": "Patchy frost 6-7 AM, areas of frost at 8 AM",
-            "source": "National Weather Service hourly forecast",
-            "url": "https://api.weather.gov/gridpoints/CTP/69,57/forecast/hourly"
-          },
-          {
-            "name": "Sunrise Friday",
-            "value": "7:31 AM",
-            "source": "Open-Meteo (CC BY 4.0)",
-            "url": "https://api.open-meteo.com/v1/forecast?latitude=40.79&longitude=-77.86&daily=sunrise,sunset&hourly=cloud_cover_low,cloud_cover_mid,cloud_cover_high&timezone=America%2FNew_York&forecast_days=2"
-          }
-        ],
-        "facts": [
-          {
-            "cat": "Tonight",
-            "text": "Tonight's low is 37°F, six degrees milder than last night's 31°F, which is why the rating drops even though the NWS still mentions patchy frost in sheltered, open low spots."
-          },
-          {
-            "cat": "New research",
-            "text": "A July 2026 model from Nenad Miljkovic's group at the University of Illinois, published in Droplet, predicts how much of a surface frost first covers. Water-loving surfaces end up with much higher frozen coverage than water-repelling ones, which affects frost density and how hard it is to scrape off."
-          },
-          {
-            "cat": "Observing tip",
-            "text": "Check the tops of cars and wooden decks rather than pavement: thin, insulated surfaces facing the open sky cool fastest and are usually the first to frost on a borderline night like this."
-          }
-        ],
-        "research": [
-          {
-            "title": "Statistical framework for condensation frosting incipience on smooth and nanostructured surfaces",
-            "url": "https://journal.hep.com.cn/droplet/EN/10.1002/dro2.70056",
-            "source": "Droplet (July 2026)",
-            "note": "Why frost covers some surfaces more readily than others."
-          }
-        ]
-      },
-      {
-        "type": "aurora",
-        "chance": 2,
-        "title": "Aurora very unlikely",
-        "sub": "Kp peaks near 2.7 in the early evening and falls toward 1 by dawn, far below the 7 or more State College usually needs.",
-        "look": {
-          "bearing": 0,
-          "label": "Low in the north"
-        },
-        "params": {
-          "kp": 2.67,
-          "cloud": 5,
-          "moon": 89
-        },
-        "conds": [
-          {
-            "name": "Storm strength",
-            "val": "Max Kp 2.67",
-            "score": 0.03,
-            "note": "Quiet conditions as yesterday's coronal-hole stream fades; no geomagnetic storm watch is in effect."
-          },
-          {
-            "name": "Clear sky",
-            "val": "About 5% cloud",
-            "score": 0.95,
-            "note": "Clear to the north all night, if anything were there to see."
-          },
-          {
-            "name": "Moonlight",
-            "val": "89% lit",
-            "score": 0.82,
-            "note": "A bright Moon would hide a faint glow low in the north."
-          }
-        ],
-        "series": [
-          {
-            "label": "Kp forecast, 3-hour blocks",
-            "unit": "Kp",
-            "max": 9,
-            "threshold": 7,
-            "thresholdLabel": "needed at 41N",
-            "source": "NOAA SWPC",
-            "points": [
-              {
-                "t": "2 PM",
-                "v": 2.33
-              },
-              {
-                "t": "5 PM",
-                "v": 2.67
-              },
-              {
-                "t": "8 PM",
-                "v": 2.33
-              },
-              {
-                "t": "11 PM",
-                "v": 2
-              },
-              {
-                "t": "2 AM",
-                "v": 1.67
-              },
-              {
-                "t": "5 AM",
-                "v": 1
-              }
-            ]
-          }
-        ],
-        "readings": [
-          {
-            "name": "Kp forecast tonight",
-            "value": "2.67 at 5-8 PM, 2.33 at 8-11 PM, then 2.0, 1.67 and 1.0",
-            "source": "NOAA SWPC 3-day forecast",
-            "url": "https://services.swpc.noaa.gov/text/3-day-forecast.txt"
-          },
-          {
-            "name": "Planetary K-index forecast",
-            "value": "Max predicted 2.33 after 8 PM",
-            "source": "NOAA SWPC",
-            "url": "https://services.swpc.noaa.gov/products/noaa-planetary-k-index-forecast.json"
-          },
-          {
-            "name": "Past 24 hours",
-            "value": "Greatest observed Kp 5 (G1), from a coronal hole high-speed stream",
-            "source": "NOAA SWPC 3-day forecast",
-            "url": "https://services.swpc.noaa.gov/text/3-day-forecast.txt"
-          }
-        ],
-        "facts": [
-          {
-            "cat": "Tonight",
-            "text": "NOAA logged a Kp of 5, a minor G1 storm, in the past 24 hours from a coronal hole stream, but that has already passed; by tonight Kp drops back to 2 or 3."
-          },
-          {
-            "cat": "New research",
-            "text": "In a 2026 JGR Space Physics paper, N. Brindley and D. Whiter used the ASK camera on Svalbard to follow auroral electric fields over 25 seconds and proposed that some fine auroral structure comes from electrons bouncing off low-frequency Alfvén waves above the ionosphere."
-          },
-          {
-            "cat": "How it works",
-            "text": "Kp is a 0 to 9 index built from magnetometers around the world every three hours. Each step is roughly a doubling in disturbance, which is why the jump from tonight's 2.7 to the 7 needed here is enormous."
-          }
-        ],
-        "research": [
-          {
-            "title": "Auroral structure could be caused by bouncing electrons",
-            "url": "https://phys.org/news/2026-10-auroral-electrons.html",
-            "source": "Phys.org / Eos (October 2026)",
-            "note": "A new explanation for small-scale structure in the aurora."
-          }
-        ]
-      }
-    ],
-    "upcoming": [
-      {
-        "date": "Oct 23-24",
-        "name": "Moon near Saturn",
-        "note": "The waxing gibbous Moon sits near Saturn in the evening on both nights."
-      },
-      {
-        "date": "Oct 25",
-        "name": "Full Hunter's Moon",
-        "note": "Rises in the east near Saturn at sunset; exactly full at 12:12 AM EDT on the 26th."
-      },
-      {
-        "date": "Oct 27",
-        "name": "Moon near the Pleiades",
-        "note": "The waning gibbous Moon passes close to the Pleiades in the late evening, with Aldebaran nearby."
-      },
-      {
-        "date": "Oct 29",
-        "name": "Bright dawn space station pass",
-        "note": "Starts 6:53 AM in the northwest, reaches 44 degrees at magnitude −2.8 and ends in the east-southeast."
-      },
-      {
-        "date": "Oct 31",
-        "name": "Brilliant dawn space station pass",
-        "note": "Starts 6:54 AM in the west-northwest and climbs to 67 degrees at magnitude −3.7, ending in the southeast."
-      }
-    ],
-    "sourceFailures": [
-      "IMO meteor calendar (no 2026 shower data, site rebuilding)",
-      "AMS meteor calendar page (no ZHR, speed or radiant)",
-      "Comet search (nothing 8th magnitude or brighter)",
-      "Heavens-Above (no evening pass; dawn passes under 20 degrees)"
-    ],
-    "ideas": [
-      {
-        "title": "IMO and AMS meteor pages still lacked rates after the Orionid peak (fifth run)",
-        "kind": "bug"
-      },
-      {
-        "title": "Oct 21 upcoming list may give the wrong Uranus opposition date",
-        "kind": "bug"
       }
     ]
   }
